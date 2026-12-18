@@ -1,7 +1,7 @@
 {
   "ready": true,
   "source": "PRIVATE SYNC",
-  "savedAt": "2026-12-17T22:29:38.497Z",
+  "savedAt": "2026-12-18T01:42:16.229Z",
   "season": "2026",
   "leagueId": "919590140",
   "scoringPeriodId": 15,
@@ -15,7 +15,7 @@
       "wins": 9,
       "losses": 5
     },
-    "total": 0,
+    "total": 8,
     "projected": 103.2,
     "starters": [
       {
@@ -1504,10 +1504,107 @@
         "name": "Chargers D/ST",
         "team": "LAC",
         "position": "DEF",
-        "points": 0,
+        "points": 8,
         "scoringPeriodId": 15,
         "projected": 2.5,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "89",
+            "label": "DEFENSE SACKS",
+            "value": 0,
+            "projected": false
+          },
+          {
+            "id": "90",
+            "label": "DEFENSE INTERCEPTIONS",
+            "value": 0,
+            "projected": false
+          },
+          {
+            "id": "91",
+            "label": "DEFENSE FUMBLES RECOVERED",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "92",
+            "label": "DEFENSE TOUCHDOWNS",
+            "value": 0,
+            "projected": false
+          },
+          {
+            "id": "108",
+            "label": "STAT 108",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "109",
+            "label": "STAT 109",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "110",
+            "label": "STAT 110",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "114",
+            "label": "STAT 114",
+            "value": 48,
+            "projected": false
+          },
+          {
+            "id": "116",
+            "label": "STAT 116",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "117",
+            "label": "STAT 117",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "120",
+            "label": "STAT 120",
+            "value": 7,
+            "projected": false
+          },
+          {
+            "id": "127",
+            "label": "STAT 127",
+            "value": 73,
+            "projected": false
+          },
+          {
+            "id": "128",
+            "label": "STAT 128",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "187",
+            "label": "STAT 187",
+            "value": 7,
+            "projected": false
+          },
+          {
+            "id": "190",
+            "label": "STAT 190",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "89",
@@ -5602,10 +5699,119 @@
         "name": "Omarion Hampton",
         "team": "LAC",
         "position": "RB",
-        "points": 0,
+        "points": 1.7,
         "scoringPeriodId": 15,
         "projected": 11.6,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "23",
+            "label": "RUSHING ATTEMPTS",
+            "value": 8,
+            "projected": false
+          },
+          {
+            "id": "24",
+            "label": "RUSHING YARDS",
+            "value": 37,
+            "projected": false
+          },
+          {
+            "id": "27",
+            "label": "STAT 27",
+            "value": 7,
+            "projected": false
+          },
+          {
+            "id": "28",
+            "label": "STAT 28",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "29",
+            "label": "STAT 29",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "30",
+            "label": "STAT 30",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "33",
+            "label": "STAT 33",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "39",
+            "label": "STAT 39",
+            "value": 4.625,
+            "projected": false
+          },
+          {
+            "id": "40",
+            "label": "STAT 40",
+            "value": 37,
+            "projected": false
+          },
+          {
+            "id": "65",
+            "label": "STAT 65",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "66",
+            "label": "STAT 66",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "68",
+            "label": "STAT 68",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "69",
+            "label": "STAT 69",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "70",
+            "label": "STAT 70",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "72",
+            "label": "FUMBLES LOST",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "73",
+            "label": "STAT 73",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "212",
+            "label": "STAT 212",
+            "value": 1,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "23",
@@ -6000,297 +6206,6 @@
         "starter": false
       },
       {
-        "id": "-16014",
-        "name": "Rams D/ST",
-        "team": "LAR",
-        "position": "DEF",
-        "points": 0,
-        "scoringPeriodId": 15,
-        "projected": 5.4,
-        "gameStats": [],
-        "projectedGameStats": [
-          {
-            "id": "89",
-            "label": "PROJ DEFENSE SACKS",
-            "value": 0.01,
-            "projected": true
-          },
-          {
-            "id": "90",
-            "label": "PROJ DEFENSE INTERCEPTIONS",
-            "value": 0.045,
-            "projected": true
-          },
-          {
-            "id": "91",
-            "label": "PROJ DEFENSE FUMBLES RECOVERED",
-            "value": 0.165,
-            "projected": true
-          },
-          {
-            "id": "92",
-            "label": "PROJ DEFENSE TOUCHDOWNS",
-            "value": 0.16,
-            "projected": true
-          },
-          {
-            "id": "93",
-            "label": "PROJ STAT 93",
-            "value": 0.007427504,
-            "projected": true
-          },
-          {
-            "id": "94",
-            "label": "PROJ STAT 94",
-            "value": 0.092251555,
-            "projected": true
-          },
-          {
-            "id": "95",
-            "label": "PROJ POINTS ALLOWED",
-            "value": 0.777783549,
-            "projected": true
-          },
-          {
-            "id": "96",
-            "label": "PROJ YARDS ALLOWED",
-            "value": 0.544576017,
-            "projected": true
-          },
-          {
-            "id": "97",
-            "label": "PROJ STAT 97",
-            "value": 0.122029484,
-            "projected": true
-          },
-          {
-            "id": "98",
-            "label": "PROJ STAT 98",
-            "value": 0.015738126,
-            "projected": true
-          },
-          {
-            "id": "99",
-            "label": "PROJ STAT 99",
-            "value": 2.119685752,
-            "projected": true
-          },
-          {
-            "id": "100",
-            "label": "PROJ STAT 100",
-            "value": 4.239371504,
-            "projected": true
-          },
-          {
-            "id": "101",
-            "label": "PROJ STAT 101",
-            "value": 0.009724911,
-            "projected": true
-          },
-          {
-            "id": "102",
-            "label": "PROJ STAT 102",
-            "value": 0.013201139,
-            "projected": true
-          },
-          {
-            "id": "103",
-            "label": "PROJ STAT 103",
-            "value": 0.06030419,
-            "projected": true
-          },
-          {
-            "id": "104",
-            "label": "PROJ STAT 104",
-            "value": 0.031947365,
-            "projected": true
-          },
-          {
-            "id": "105",
-            "label": "PROJ STAT 105",
-            "value": 0.122605108,
-            "projected": true
-          },
-          {
-            "id": "106",
-            "label": "PROJ STAT 106",
-            "value": 0.837809256,
-            "projected": true
-          },
-          {
-            "id": "109",
-            "label": "PROJ STAT 109",
-            "value": 61.82755108,
-            "projected": true
-          },
-          {
-            "id": "110",
-            "label": "PROJ STAT 110",
-            "value": 20,
-            "projected": true
-          },
-          {
-            "id": "111",
-            "label": "PROJ STAT 111",
-            "value": 12,
-            "projected": true
-          },
-          {
-            "id": "112",
-            "label": "PROJ STAT 112",
-            "value": 3.151285116,
-            "projected": true
-          },
-          {
-            "id": "113",
-            "label": "PROJ STAT 113",
-            "value": 5.65439588,
-            "projected": true
-          },
-          {
-            "id": "114",
-            "label": "PROJ STAT 114",
-            "value": 102.895165,
-            "projected": true
-          },
-          {
-            "id": "115",
-            "label": "PROJ STAT 115",
-            "value": 15.02198531,
-            "projected": true
-          },
-          {
-            "id": "116",
-            "label": "PROJ STAT 116",
-            "value": 10,
-            "projected": true
-          },
-          {
-            "id": "117",
-            "label": "PROJ STAT 117",
-            "value": 4,
-            "projected": true
-          },
-          {
-            "id": "118",
-            "label": "PROJ STAT 118",
-            "value": 1,
-            "projected": true
-          },
-          {
-            "id": "120",
-            "label": "PROJ STAT 120",
-            "value": 23.60895323,
-            "projected": true
-          },
-          {
-            "id": "121",
-            "label": "PROJ STAT 121",
-            "value": 0.145,
-            "projected": true
-          },
-          {
-            "id": "122",
-            "label": "PROJ STAT 122",
-            "value": 0.22,
-            "projected": true
-          },
-          {
-            "id": "123",
-            "label": "PROJ STAT 123",
-            "value": 0.165,
-            "projected": true
-          },
-          {
-            "id": "124",
-            "label": "PROJ STAT 124",
-            "value": 0.08,
-            "projected": true
-          },
-          {
-            "id": "125",
-            "label": "PROJ STAT 125",
-            "value": 0.01,
-            "projected": true
-          },
-          {
-            "id": "126",
-            "label": "PROJ STAT 126",
-            "value": 23.60895323,
-            "projected": true
-          },
-          {
-            "id": "127",
-            "label": "PROJ STAT 127",
-            "value": 337.7792618,
-            "projected": true
-          },
-          {
-            "id": "129",
-            "label": "PROJ STAT 129",
-            "value": 0.028008403,
-            "projected": true
-          },
-          {
-            "id": "130",
-            "label": "PROJ STAT 130",
-            "value": 0.240072022,
-            "projected": true
-          },
-          {
-            "id": "131",
-            "label": "PROJ STAT 131",
-            "value": 0.22206662,
-            "projected": true
-          },
-          {
-            "id": "132",
-            "label": "PROJ STAT 132",
-            "value": 0.231069321,
-            "projected": true
-          },
-          {
-            "id": "133",
-            "label": "PROJ STAT 133",
-            "value": 0.159047714,
-            "projected": true
-          },
-          {
-            "id": "134",
-            "label": "PROJ STAT 134",
-            "value": 0.080024007,
-            "projected": true
-          },
-          {
-            "id": "135",
-            "label": "PROJ STAT 135",
-            "value": 0.031009303,
-            "projected": true
-          },
-          {
-            "id": "136",
-            "label": "PROJ STAT 136",
-            "value": 0.008702611,
-            "projected": true
-          },
-          {
-            "id": "137",
-            "label": "PROJ STAT 137",
-            "value": 337.7792618,
-            "projected": true
-          },
-          {
-            "id": "210",
-            "label": "PROJ STAT 210",
-            "value": 1,
-            "projected": true
-          }
-        ],
-        "injuryStatus": "",
-        "headshot": "",
-        "starter": false
-      },
-      {
         "id": "3054212",
         "name": "Jonnu Smith",
         "team": "GB",
@@ -6430,6 +6345,273 @@
             "id": "213",
             "label": "PROJ STAT 213",
             "value": 1.470707106,
+            "projected": true
+          }
+        ],
+        "injuryStatus": "ACTIVE",
+        "headshot": "",
+        "starter": false
+      },
+      {
+        "id": "12483",
+        "name": "Matthew Stafford",
+        "team": "LAR",
+        "position": "QB",
+        "points": 0,
+        "scoringPeriodId": 15,
+        "projected": 15.6,
+        "gameStats": [],
+        "projectedGameStats": [
+          {
+            "id": "0",
+            "label": "PROJ PASSING ATTEMPTS",
+            "value": 32.05470453,
+            "projected": true
+          },
+          {
+            "id": "1",
+            "label": "PROJ PASSING COMPLETIONS",
+            "value": 21.87156164,
+            "projected": true
+          },
+          {
+            "id": "2",
+            "label": "PROJ INCOMPLETE PASSES",
+            "value": 10.18314289,
+            "projected": true
+          },
+          {
+            "id": "3",
+            "label": "PROJ PASSING YARDS",
+            "value": 250.8775467,
+            "projected": true
+          },
+          {
+            "id": "4",
+            "label": "PROJ PASSING TOUCHDOWNS",
+            "value": 1.700275912,
+            "projected": true
+          },
+          {
+            "id": "5",
+            "label": "PROJ STAT 5",
+            "value": 50,
+            "projected": true
+          },
+          {
+            "id": "6",
+            "label": "PROJ STAT 6",
+            "value": 25,
+            "projected": true
+          },
+          {
+            "id": "7",
+            "label": "PROJ STAT 7",
+            "value": 12,
+            "projected": true
+          },
+          {
+            "id": "8",
+            "label": "PROJ STAT 8",
+            "value": 10,
+            "projected": true
+          },
+          {
+            "id": "9",
+            "label": "PROJ STAT 9",
+            "value": 5,
+            "projected": true
+          },
+          {
+            "id": "10",
+            "label": "PROJ STAT 10",
+            "value": 2,
+            "projected": true
+          },
+          {
+            "id": "11",
+            "label": "PROJ STAT 11",
+            "value": 4,
+            "projected": true
+          },
+          {
+            "id": "12",
+            "label": "PROJ STAT 12",
+            "value": 2,
+            "projected": true
+          },
+          {
+            "id": "15",
+            "label": "PROJ STAT 15",
+            "value": 0.211817515,
+            "projected": true
+          },
+          {
+            "id": "16",
+            "label": "PROJ STAT 16",
+            "value": 0.138422746,
+            "projected": true
+          },
+          {
+            "id": "17",
+            "label": "PROJ STAT 17",
+            "value": 0.226027166,
+            "projected": true
+          },
+          {
+            "id": "18",
+            "label": "PROJ STAT 18",
+            "value": 0.030530344,
+            "projected": true
+          },
+          {
+            "id": "19",
+            "label": "PROJ INTERCEPTIONS",
+            "value": 0.068449559,
+            "projected": true
+          },
+          {
+            "id": "20",
+            "label": "PROJ SACKS TAKEN",
+            "value": 0.810400005,
+            "projected": true
+          },
+          {
+            "id": "21",
+            "label": "PROJ STAT 21",
+            "value": 0.682319864,
+            "projected": true
+          },
+          {
+            "id": "22",
+            "label": "PROJ STAT 22",
+            "value": 250.8775467,
+            "projected": true
+          },
+          {
+            "id": "23",
+            "label": "PROJ RUSHING ATTEMPTS",
+            "value": 1.674007064,
+            "projected": true
+          },
+          {
+            "id": "24",
+            "label": "PROJ RUSHING YARDS",
+            "value": 3.671606933,
+            "projected": true
+          },
+          {
+            "id": "25",
+            "label": "PROJ RUSHING TOUCHDOWNS",
+            "value": 0.039657728,
+            "projected": true
+          },
+          {
+            "id": "26",
+            "label": "PROJ STAT 26",
+            "value": 0.00116,
+            "projected": true
+          },
+          {
+            "id": "35",
+            "label": "PROJ STAT 35",
+            "value": 0.003117503,
+            "projected": true
+          },
+          {
+            "id": "36",
+            "label": "PROJ STAT 36",
+            "value": 0.002182252,
+            "projected": true
+          },
+          {
+            "id": "39",
+            "label": "PROJ STAT 39",
+            "value": 2.193304325,
+            "projected": true
+          },
+          {
+            "id": "40",
+            "label": "PROJ STAT 40",
+            "value": 3.671606933,
+            "projected": true
+          },
+          {
+            "id": "62",
+            "label": "PROJ STAT 62",
+            "value": 0.069612197,
+            "projected": true
+          },
+          {
+            "id": "63",
+            "label": "PROJ STAT 63",
+            "value": 0.00158,
+            "projected": true
+          },
+          {
+            "id": "64",
+            "label": "PROJ STAT 64",
+            "value": 1.933342027,
+            "projected": true
+          },
+          {
+            "id": "65",
+            "label": "PROJ STAT 65",
+            "value": 0.342054611,
+            "projected": true
+          },
+          {
+            "id": "66",
+            "label": "PROJ STAT 66",
+            "value": 0.016847153,
+            "projected": true
+          },
+          {
+            "id": "68",
+            "label": "PROJ STAT 68",
+            "value": 0.358901764,
+            "projected": true
+          },
+          {
+            "id": "69",
+            "label": "PROJ STAT 69",
+            "value": 0.164186213,
+            "projected": true
+          },
+          {
+            "id": "70",
+            "label": "PROJ STAT 70",
+            "value": 0.007749691,
+            "projected": true
+          },
+          {
+            "id": "72",
+            "label": "PROJ FUMBLES LOST",
+            "value": 0.171935904,
+            "projected": true
+          },
+          {
+            "id": "73",
+            "label": "PROJ STAT 73",
+            "value": 0.982335909,
+            "projected": true
+          },
+          {
+            "id": "210",
+            "label": "PROJ STAT 210",
+            "value": 1,
+            "projected": true
+          },
+          {
+            "id": "211",
+            "label": "PROJ STAT 211",
+            "value": 12.06820747,
+            "projected": true
+          },
+          {
+            "id": "212",
+            "label": "PROJ STAT 212",
+            "value": 0.377120911,
             "projected": true
           }
         ],
@@ -10119,7 +10301,7 @@
         "wins": 7,
         "losses": 7
       },
-      "total": 0,
+      "total": 6.8,
       "projected": 115.2,
       "starters": [
         {
@@ -10459,10 +10641,113 @@
           "name": "Brock Purdy",
           "team": "SF",
           "position": "QB",
-          "points": 0,
+          "points": 6.8,
           "scoringPeriodId": 15,
           "projected": 23,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "0",
+              "label": "PASSING ATTEMPTS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "1",
+              "label": "PASSING COMPLETIONS",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "2",
+              "label": "INCOMPLETE PASSES",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "3",
+              "label": "PASSING YARDS",
+              "value": 69,
+              "projected": false
+            },
+            {
+              "id": "4",
+              "label": "PASSING TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "5",
+              "label": "STAT 5",
+              "value": 13,
+              "projected": false
+            },
+            {
+              "id": "6",
+              "label": "STAT 6",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "7",
+              "label": "STAT 7",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "8",
+              "label": "STAT 8",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "9",
+              "label": "STAT 9",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "15",
+              "label": "STAT 15",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "16",
+              "label": "STAT 16",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "21",
+              "label": "STAT 21",
+              "value": 66.67,
+              "projected": false
+            },
+            {
+              "id": "22",
+              "label": "STAT 22",
+              "value": 69,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "211",
+              "label": "STAT 211",
+              "value": 2,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "0",
@@ -12462,10 +12747,113 @@
           "name": "49ers D/ST",
           "team": "SF",
           "position": "DEF",
-          "points": 0,
+          "points": 8,
           "scoringPeriodId": 15,
           "projected": 8.9,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "89",
+              "label": "DEFENSE SACKS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "90",
+              "label": "DEFENSE INTERCEPTIONS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "91",
+              "label": "DEFENSE FUMBLES RECOVERED",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "92",
+              "label": "DEFENSE TOUCHDOWNS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "96",
+              "label": "YARDS ALLOWED",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "106",
+              "label": "STAT 106",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "107",
+              "label": "STAT 107",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "108",
+              "label": "STAT 108",
+              "value": 12,
+              "projected": false
+            },
+            {
+              "id": "109",
+              "label": "STAT 109",
+              "value": 20,
+              "projected": false
+            },
+            {
+              "id": "110",
+              "label": "STAT 110",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "111",
+              "label": "STAT 111",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "120",
+              "label": "STAT 120",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "127",
+              "label": "STAT 127",
+              "value": 112,
+              "projected": false
+            },
+            {
+              "id": "129",
+              "label": "STAT 129",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "187",
+              "label": "STAT 187",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "190",
+              "label": "STAT 190",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "89",
@@ -16237,10 +16625,119 @@
           "name": "Omarion Hampton",
           "team": "LAC",
           "position": "RB",
-          "points": 0,
+          "points": 1.7,
           "scoringPeriodId": 15,
           "projected": 11.6,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 37,
+              "projected": false
+            },
+            {
+              "id": "27",
+              "label": "STAT 27",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "28",
+              "label": "STAT 28",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "29",
+              "label": "STAT 29",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "30",
+              "label": "STAT 30",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "33",
+              "label": "STAT 33",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 4.625,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 37,
+              "projected": false
+            },
+            {
+              "id": "65",
+              "label": "STAT 65",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "66",
+              "label": "STAT 66",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "68",
+              "label": "STAT 68",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "69",
+              "label": "STAT 69",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "70",
+              "label": "STAT 70",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "72",
+              "label": "FUMBLES LOST",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "73",
+              "label": "STAT 73",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -16635,297 +17132,6 @@
           "starter": false
         },
         {
-          "id": "-16014",
-          "name": "Rams D/ST",
-          "team": "LAR",
-          "position": "DEF",
-          "points": 0,
-          "scoringPeriodId": 15,
-          "projected": 5.4,
-          "gameStats": [],
-          "projectedGameStats": [
-            {
-              "id": "89",
-              "label": "PROJ DEFENSE SACKS",
-              "value": 0.01,
-              "projected": true
-            },
-            {
-              "id": "90",
-              "label": "PROJ DEFENSE INTERCEPTIONS",
-              "value": 0.045,
-              "projected": true
-            },
-            {
-              "id": "91",
-              "label": "PROJ DEFENSE FUMBLES RECOVERED",
-              "value": 0.165,
-              "projected": true
-            },
-            {
-              "id": "92",
-              "label": "PROJ DEFENSE TOUCHDOWNS",
-              "value": 0.16,
-              "projected": true
-            },
-            {
-              "id": "93",
-              "label": "PROJ STAT 93",
-              "value": 0.007427504,
-              "projected": true
-            },
-            {
-              "id": "94",
-              "label": "PROJ STAT 94",
-              "value": 0.092251555,
-              "projected": true
-            },
-            {
-              "id": "95",
-              "label": "PROJ POINTS ALLOWED",
-              "value": 0.777783549,
-              "projected": true
-            },
-            {
-              "id": "96",
-              "label": "PROJ YARDS ALLOWED",
-              "value": 0.544576017,
-              "projected": true
-            },
-            {
-              "id": "97",
-              "label": "PROJ STAT 97",
-              "value": 0.122029484,
-              "projected": true
-            },
-            {
-              "id": "98",
-              "label": "PROJ STAT 98",
-              "value": 0.015738126,
-              "projected": true
-            },
-            {
-              "id": "99",
-              "label": "PROJ STAT 99",
-              "value": 2.119685752,
-              "projected": true
-            },
-            {
-              "id": "100",
-              "label": "PROJ STAT 100",
-              "value": 4.239371504,
-              "projected": true
-            },
-            {
-              "id": "101",
-              "label": "PROJ STAT 101",
-              "value": 0.009724911,
-              "projected": true
-            },
-            {
-              "id": "102",
-              "label": "PROJ STAT 102",
-              "value": 0.013201139,
-              "projected": true
-            },
-            {
-              "id": "103",
-              "label": "PROJ STAT 103",
-              "value": 0.06030419,
-              "projected": true
-            },
-            {
-              "id": "104",
-              "label": "PROJ STAT 104",
-              "value": 0.031947365,
-              "projected": true
-            },
-            {
-              "id": "105",
-              "label": "PROJ STAT 105",
-              "value": 0.122605108,
-              "projected": true
-            },
-            {
-              "id": "106",
-              "label": "PROJ STAT 106",
-              "value": 0.837809256,
-              "projected": true
-            },
-            {
-              "id": "109",
-              "label": "PROJ STAT 109",
-              "value": 61.82755108,
-              "projected": true
-            },
-            {
-              "id": "110",
-              "label": "PROJ STAT 110",
-              "value": 20,
-              "projected": true
-            },
-            {
-              "id": "111",
-              "label": "PROJ STAT 111",
-              "value": 12,
-              "projected": true
-            },
-            {
-              "id": "112",
-              "label": "PROJ STAT 112",
-              "value": 3.151285116,
-              "projected": true
-            },
-            {
-              "id": "113",
-              "label": "PROJ STAT 113",
-              "value": 5.65439588,
-              "projected": true
-            },
-            {
-              "id": "114",
-              "label": "PROJ STAT 114",
-              "value": 102.895165,
-              "projected": true
-            },
-            {
-              "id": "115",
-              "label": "PROJ STAT 115",
-              "value": 15.02198531,
-              "projected": true
-            },
-            {
-              "id": "116",
-              "label": "PROJ STAT 116",
-              "value": 10,
-              "projected": true
-            },
-            {
-              "id": "117",
-              "label": "PROJ STAT 117",
-              "value": 4,
-              "projected": true
-            },
-            {
-              "id": "118",
-              "label": "PROJ STAT 118",
-              "value": 1,
-              "projected": true
-            },
-            {
-              "id": "120",
-              "label": "PROJ STAT 120",
-              "value": 23.60895323,
-              "projected": true
-            },
-            {
-              "id": "121",
-              "label": "PROJ STAT 121",
-              "value": 0.145,
-              "projected": true
-            },
-            {
-              "id": "122",
-              "label": "PROJ STAT 122",
-              "value": 0.22,
-              "projected": true
-            },
-            {
-              "id": "123",
-              "label": "PROJ STAT 123",
-              "value": 0.165,
-              "projected": true
-            },
-            {
-              "id": "124",
-              "label": "PROJ STAT 124",
-              "value": 0.08,
-              "projected": true
-            },
-            {
-              "id": "125",
-              "label": "PROJ STAT 125",
-              "value": 0.01,
-              "projected": true
-            },
-            {
-              "id": "126",
-              "label": "PROJ STAT 126",
-              "value": 23.60895323,
-              "projected": true
-            },
-            {
-              "id": "127",
-              "label": "PROJ STAT 127",
-              "value": 337.7792618,
-              "projected": true
-            },
-            {
-              "id": "129",
-              "label": "PROJ STAT 129",
-              "value": 0.028008403,
-              "projected": true
-            },
-            {
-              "id": "130",
-              "label": "PROJ STAT 130",
-              "value": 0.240072022,
-              "projected": true
-            },
-            {
-              "id": "131",
-              "label": "PROJ STAT 131",
-              "value": 0.22206662,
-              "projected": true
-            },
-            {
-              "id": "132",
-              "label": "PROJ STAT 132",
-              "value": 0.231069321,
-              "projected": true
-            },
-            {
-              "id": "133",
-              "label": "PROJ STAT 133",
-              "value": 0.159047714,
-              "projected": true
-            },
-            {
-              "id": "134",
-              "label": "PROJ STAT 134",
-              "value": 0.080024007,
-              "projected": true
-            },
-            {
-              "id": "135",
-              "label": "PROJ STAT 135",
-              "value": 0.031009303,
-              "projected": true
-            },
-            {
-              "id": "136",
-              "label": "PROJ STAT 136",
-              "value": 0.008702611,
-              "projected": true
-            },
-            {
-              "id": "137",
-              "label": "PROJ STAT 137",
-              "value": 337.7792618,
-              "projected": true
-            },
-            {
-              "id": "210",
-              "label": "PROJ STAT 210",
-              "value": 1,
-              "projected": true
-            }
-          ],
-          "injuryStatus": "",
-          "headshot": "",
-          "starter": false
-        },
-        {
           "id": "3054212",
           "name": "Jonnu Smith",
           "team": "GB",
@@ -17065,6 +17271,273 @@
               "id": "213",
               "label": "PROJ STAT 213",
               "value": 1.470707106,
+              "projected": true
+            }
+          ],
+          "injuryStatus": "ACTIVE",
+          "headshot": "",
+          "starter": false
+        },
+        {
+          "id": "12483",
+          "name": "Matthew Stafford",
+          "team": "LAR",
+          "position": "QB",
+          "points": 0,
+          "scoringPeriodId": 15,
+          "projected": 15.6,
+          "gameStats": [],
+          "projectedGameStats": [
+            {
+              "id": "0",
+              "label": "PROJ PASSING ATTEMPTS",
+              "value": 32.05470453,
+              "projected": true
+            },
+            {
+              "id": "1",
+              "label": "PROJ PASSING COMPLETIONS",
+              "value": 21.87156164,
+              "projected": true
+            },
+            {
+              "id": "2",
+              "label": "PROJ INCOMPLETE PASSES",
+              "value": 10.18314289,
+              "projected": true
+            },
+            {
+              "id": "3",
+              "label": "PROJ PASSING YARDS",
+              "value": 250.8775467,
+              "projected": true
+            },
+            {
+              "id": "4",
+              "label": "PROJ PASSING TOUCHDOWNS",
+              "value": 1.700275912,
+              "projected": true
+            },
+            {
+              "id": "5",
+              "label": "PROJ STAT 5",
+              "value": 50,
+              "projected": true
+            },
+            {
+              "id": "6",
+              "label": "PROJ STAT 6",
+              "value": 25,
+              "projected": true
+            },
+            {
+              "id": "7",
+              "label": "PROJ STAT 7",
+              "value": 12,
+              "projected": true
+            },
+            {
+              "id": "8",
+              "label": "PROJ STAT 8",
+              "value": 10,
+              "projected": true
+            },
+            {
+              "id": "9",
+              "label": "PROJ STAT 9",
+              "value": 5,
+              "projected": true
+            },
+            {
+              "id": "10",
+              "label": "PROJ STAT 10",
+              "value": 2,
+              "projected": true
+            },
+            {
+              "id": "11",
+              "label": "PROJ STAT 11",
+              "value": 4,
+              "projected": true
+            },
+            {
+              "id": "12",
+              "label": "PROJ STAT 12",
+              "value": 2,
+              "projected": true
+            },
+            {
+              "id": "15",
+              "label": "PROJ STAT 15",
+              "value": 0.211817515,
+              "projected": true
+            },
+            {
+              "id": "16",
+              "label": "PROJ STAT 16",
+              "value": 0.138422746,
+              "projected": true
+            },
+            {
+              "id": "17",
+              "label": "PROJ STAT 17",
+              "value": 0.226027166,
+              "projected": true
+            },
+            {
+              "id": "18",
+              "label": "PROJ STAT 18",
+              "value": 0.030530344,
+              "projected": true
+            },
+            {
+              "id": "19",
+              "label": "PROJ INTERCEPTIONS",
+              "value": 0.068449559,
+              "projected": true
+            },
+            {
+              "id": "20",
+              "label": "PROJ SACKS TAKEN",
+              "value": 0.810400005,
+              "projected": true
+            },
+            {
+              "id": "21",
+              "label": "PROJ STAT 21",
+              "value": 0.682319864,
+              "projected": true
+            },
+            {
+              "id": "22",
+              "label": "PROJ STAT 22",
+              "value": 250.8775467,
+              "projected": true
+            },
+            {
+              "id": "23",
+              "label": "PROJ RUSHING ATTEMPTS",
+              "value": 1.674007064,
+              "projected": true
+            },
+            {
+              "id": "24",
+              "label": "PROJ RUSHING YARDS",
+              "value": 3.671606933,
+              "projected": true
+            },
+            {
+              "id": "25",
+              "label": "PROJ RUSHING TOUCHDOWNS",
+              "value": 0.039657728,
+              "projected": true
+            },
+            {
+              "id": "26",
+              "label": "PROJ STAT 26",
+              "value": 0.00116,
+              "projected": true
+            },
+            {
+              "id": "35",
+              "label": "PROJ STAT 35",
+              "value": 0.003117503,
+              "projected": true
+            },
+            {
+              "id": "36",
+              "label": "PROJ STAT 36",
+              "value": 0.002182252,
+              "projected": true
+            },
+            {
+              "id": "39",
+              "label": "PROJ STAT 39",
+              "value": 2.193304325,
+              "projected": true
+            },
+            {
+              "id": "40",
+              "label": "PROJ STAT 40",
+              "value": 3.671606933,
+              "projected": true
+            },
+            {
+              "id": "62",
+              "label": "PROJ STAT 62",
+              "value": 0.069612197,
+              "projected": true
+            },
+            {
+              "id": "63",
+              "label": "PROJ STAT 63",
+              "value": 0.00158,
+              "projected": true
+            },
+            {
+              "id": "64",
+              "label": "PROJ STAT 64",
+              "value": 1.933342027,
+              "projected": true
+            },
+            {
+              "id": "65",
+              "label": "PROJ STAT 65",
+              "value": 0.342054611,
+              "projected": true
+            },
+            {
+              "id": "66",
+              "label": "PROJ STAT 66",
+              "value": 0.016847153,
+              "projected": true
+            },
+            {
+              "id": "68",
+              "label": "PROJ STAT 68",
+              "value": 0.358901764,
+              "projected": true
+            },
+            {
+              "id": "69",
+              "label": "PROJ STAT 69",
+              "value": 0.164186213,
+              "projected": true
+            },
+            {
+              "id": "70",
+              "label": "PROJ STAT 70",
+              "value": 0.007749691,
+              "projected": true
+            },
+            {
+              "id": "72",
+              "label": "PROJ FUMBLES LOST",
+              "value": 0.171935904,
+              "projected": true
+            },
+            {
+              "id": "73",
+              "label": "PROJ STAT 73",
+              "value": 0.982335909,
+              "projected": true
+            },
+            {
+              "id": "210",
+              "label": "PROJ STAT 210",
+              "value": 1,
+              "projected": true
+            },
+            {
+              "id": "211",
+              "label": "PROJ STAT 211",
+              "value": 12.06820747,
+              "projected": true
+            },
+            {
+              "id": "212",
+              "label": "PROJ STAT 212",
+              "value": 0.377120911,
               "projected": true
             }
           ],
@@ -19052,10 +19525,35 @@
           "name": "Cameron Dicker",
           "team": "LAC",
           "position": "K",
-          "points": 0,
+          "points": 1,
           "scoringPeriodId": 15,
           "projected": 8.6,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "86",
+              "label": "STAT 86",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "87",
+              "label": "STAT 87",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "74",
@@ -19202,7 +19700,20 @@
           "points": 0,
           "scoringPeriodId": 15,
           "projected": 14.3,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -19451,7 +19962,7 @@
               "projected": true
             }
           ],
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "headshot": "",
           "starter": false
         },
@@ -19474,10 +19985,149 @@
           "name": "Justin Herbert",
           "team": "LAC",
           "position": "QB",
-          "points": 0,
+          "points": 7.1,
           "scoringPeriodId": 15,
           "projected": 14.2,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "0",
+              "label": "PASSING ATTEMPTS",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "1",
+              "label": "PASSING COMPLETIONS",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "3",
+              "label": "PASSING YARDS",
+              "value": 74,
+              "projected": false
+            },
+            {
+              "id": "4",
+              "label": "PASSING TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "5",
+              "label": "STAT 5",
+              "value": 14,
+              "projected": false
+            },
+            {
+              "id": "6",
+              "label": "STAT 6",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "7",
+              "label": "STAT 7",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "8",
+              "label": "STAT 8",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "9",
+              "label": "STAT 9",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "11",
+              "label": "STAT 11",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "21",
+              "label": "STAT 21",
+              "value": 100,
+              "projected": false
+            },
+            {
+              "id": "22",
+              "label": "STAT 22",
+              "value": 74,
+              "projected": false
+            },
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "108",
+              "label": "STAT 108",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "109",
+              "label": "STAT 109",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "175",
+              "label": "STAT 175",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "211",
+              "label": "STAT 211",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "0",
@@ -20666,7 +21316,7 @@
               "projected": true
             }
           ],
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "headshot": "",
           "starter": true
         },
@@ -29771,7 +30421,7 @@
         "losses": 7
       },
       "total": 0,
-      "projected": 128.1,
+      "projected": 133.4,
       "starters": [
         {
           "id": "4242335",
@@ -30047,97 +30697,61 @@
           "starter": true
         },
         {
-          "id": "4426388",
-          "name": "Jameson Williams",
-          "team": "DET",
+          "id": "4426354",
+          "name": "George Pickens",
+          "team": "DAL",
           "position": "WR",
           "points": 0,
           "scoringPeriodId": 15,
-          "projected": 12.2,
+          "projected": 14,
           "gameStats": [],
           "projectedGameStats": [
             {
-              "id": "23",
-              "label": "PROJ RUSHING ATTEMPTS",
-              "value": 0.632470603,
-              "projected": true
-            },
-            {
-              "id": "24",
-              "label": "PROJ RUSHING YARDS",
-              "value": 3.952137744,
-              "projected": true
-            },
-            {
-              "id": "25",
-              "label": "PROJ RUSHING TOUCHDOWNS",
-              "value": 0.052834201,
-              "projected": true
-            },
-            {
-              "id": "35",
-              "label": "PROJ STAT 35",
-              "value": 0.001166676,
-              "projected": true
-            },
-            {
-              "id": "39",
-              "label": "PROJ STAT 39",
-              "value": 6.248729547,
-              "projected": true
-            },
-            {
-              "id": "40",
-              "label": "PROJ STAT 40",
-              "value": 3.952137744,
-              "projected": true
-            },
-            {
               "id": "42",
               "label": "PROJ RECEIVING YARDS",
-              "value": 57.92500785,
+              "value": 67.40318706,
               "projected": true
             },
             {
               "id": "43",
               "label": "PROJ RECEIVING TOUCHDOWNS",
-              "value": 0.29130031,
+              "value": 0.354699977,
               "projected": true
             },
             {
               "id": "44",
               "label": "PROJ STAT 44",
-              "value": 0.0073908,
+              "value": 0.025732031,
               "projected": true
             },
             {
               "id": "45",
               "label": "PROJ STAT 45",
-              "value": 0.017350739,
+              "value": 0.012207167,
               "projected": true
             },
             {
               "id": "46",
               "label": "PROJ STAT 46",
-              "value": 0.011338708,
+              "value": 0.007977384,
               "projected": true
             },
             {
               "id": "47",
               "label": "PROJ STAT 47",
-              "value": 11,
+              "value": 13,
               "projected": true
             },
             {
               "id": "48",
               "label": "PROJ STAT 48",
-              "value": 5,
+              "value": 6,
               "projected": true
             },
             {
               "id": "49",
               "label": "PROJ STAT 49",
-              "value": 2,
+              "value": 3,
               "projected": true
             },
             {
@@ -30155,85 +30769,73 @@
             {
               "id": "53",
               "label": "PROJ RECEPTIONS",
-              "value": 4.016981321,
+              "value": 5.167071448,
               "projected": true
             },
             {
               "id": "56",
               "label": "PROJ STAT 56",
-              "value": 0.141999201,
+              "value": 0.206518598,
               "projected": true
             },
             {
               "id": "57",
               "label": "PROJ STAT 57",
-              "value": 0.00439,
+              "value": 0.00639,
               "projected": true
             },
             {
               "id": "58",
               "label": "PROJ TARGETS",
-              "value": 6.442957758,
+              "value": 8.199948744,
               "projected": true
             },
             {
               "id": "60",
               "label": "PROJ STAT 60",
-              "value": 14.42003416,
+              "value": 13.04475615,
               "projected": true
             },
             {
               "id": "61",
               "label": "PROJ STAT 61",
-              "value": 57.92500785,
+              "value": 67.40318706,
               "projected": true
             },
             {
               "id": "62",
               "label": "PROJ STAT 62",
-              "value": 0.008337317,
-              "projected": true
-            },
-            {
-              "id": "66",
-              "label": "PROJ STAT 66",
-              "value": 0.006603996,
+              "value": 0.025732031,
               "projected": true
             },
             {
               "id": "67",
               "label": "PROJ STAT 67",
-              "value": 0.041943654,
+              "value": 0.086904648,
               "projected": true
             },
             {
               "id": "68",
               "label": "PROJ STAT 68",
-              "value": 0.04854765,
-              "projected": true
-            },
-            {
-              "id": "70",
-              "label": "PROJ STAT 70",
-              "value": 0.003037838,
+              "value": 0.086904648,
               "projected": true
             },
             {
               "id": "71",
               "label": "PROJ STAT 71",
-              "value": 0.023488446,
+              "value": 0.048666603,
               "projected": true
             },
             {
               "id": "72",
               "label": "PROJ FUMBLES LOST",
-              "value": 0.026526285,
+              "value": 0.048666603,
               "projected": true
             },
             {
               "id": "73",
               "label": "PROJ STAT 73",
-              "value": 0.026526285,
+              "value": 0.048666603,
               "projected": true
             },
             {
@@ -30243,15 +30845,9 @@
               "projected": true
             },
             {
-              "id": "212",
-              "label": "PROJ STAT 212",
-              "value": 0.333139546,
-              "projected": true
-            },
-            {
               "id": "213",
               "label": "PROJ STAT 213",
-              "value": 2.564434266,
+              "value": 3.113873851,
               "projected": true
             }
           ],
@@ -31520,127 +32116,127 @@
           "starter": true
         },
         {
-          "id": "-16013",
-          "name": "Raiders D/ST",
-          "team": "LV",
+          "id": "-16028",
+          "name": "Commanders D/ST",
+          "team": "WAS",
           "position": "DEF",
           "points": 0,
           "scoringPeriodId": 15,
-          "projected": 3.4,
+          "projected": 6.9,
           "gameStats": [],
           "projectedGameStats": [
             {
               "id": "89",
               "label": "PROJ DEFENSE SACKS",
-              "value": 0.002296785,
+              "value": 0.016619944,
               "projected": true
             },
             {
               "id": "90",
               "label": "PROJ DEFENSE INTERCEPTIONS",
-              "value": 0.00998602,
+              "value": 0.075090108,
               "projected": true
             },
             {
               "id": "91",
               "label": "PROJ DEFENSE FUMBLES RECOVERED",
-              "value": 0.066906331,
+              "value": 0.249299159,
               "projected": true
             },
             {
               "id": "92",
               "label": "PROJ DEFENSE TOUCHDOWNS",
-              "value": 0.103854604,
+              "value": 0.2082499,
               "projected": true
             },
             {
               "id": "93",
               "label": "PROJ STAT 93",
-              "value": 0.007558698,
+              "value": 0.007059623,
               "projected": true
             },
             {
               "id": "94",
               "label": "PROJ STAT 94",
-              "value": 0.095285265,
+              "value": 0.08650955,
               "projected": true
             },
             {
               "id": "95",
               "label": "PROJ POINTS ALLOWED",
-              "value": 0.594566527,
+              "value": 0.883650767,
               "projected": true
             },
             {
               "id": "96",
               "label": "PROJ YARDS ALLOWED",
-              "value": 0.557384257,
+              "value": 0.479916455,
               "projected": true
             },
             {
               "id": "97",
               "label": "PROJ STAT 97",
-              "value": 0.108798246,
+              "value": 0.110794458,
               "projected": true
             },
             {
               "id": "98",
               "label": "PROJ STAT 98",
-              "value": 0.015756715,
+              "value": 0.015094505,
               "projected": true
             },
             {
               "id": "99",
               "label": "PROJ STAT 99",
-              "value": 1.800026968,
+              "value": 2.196669515,
               "projected": true
             },
             {
               "id": "100",
               "label": "PROJ STAT 100",
-              "value": 3.600053936,
+              "value": 4.393339029,
               "projected": true
             },
             {
               "id": "101",
               "label": "PROJ STAT 101",
-              "value": 0.02082557,
+              "value": 0.0066973,
               "projected": true
             },
             {
               "id": "102",
               "label": "PROJ STAT 102",
-              "value": 0.015741899,
+              "value": 0.017715189,
               "projected": true
             },
             {
               "id": "103",
               "label": "PROJ STAT 103",
-              "value": 0.063800223,
+              "value": 0.056170456,
               "projected": true
             },
             {
               "id": "104",
               "label": "PROJ STAT 104",
-              "value": 0.031485041,
+              "value": 0.030339094,
               "projected": true
             },
             {
               "id": "105",
               "label": "PROJ STAT 105",
-              "value": 0.139411432,
+              "value": 0.117981661,
               "projected": true
             },
             {
               "id": "106",
               "label": "PROJ STAT 106",
-              "value": 0.857514241,
+              "value": 0.738333007,
               "projected": true
             },
             {
               "id": "109",
               "label": "PROJ STAT 109",
-              "value": 61.69214956,
+              "value": 60.27748542,
               "projected": true
             },
             {
@@ -31658,37 +32254,37 @@
             {
               "id": "112",
               "label": "PROJ STAT 112",
-              "value": 2.843542801,
+              "value": 2.600939592,
               "projected": true
             },
             {
               "id": "113",
               "label": "PROJ STAT 113",
-              "value": 3.464967399,
+              "value": 4.302444615,
               "projected": true
             },
             {
               "id": "114",
               "label": "PROJ STAT 114",
-              "value": 132.3189995,
+              "value": 79.59546891,
               "projected": true
             },
             {
               "id": "115",
               "label": "PROJ STAT 115",
-              "value": 15.74189899,
+              "value": 17.71518861,
               "projected": true
             },
             {
               "id": "116",
               "label": "PROJ STAT 116",
-              "value": 13,
+              "value": 7,
               "projected": true
             },
             {
               "id": "117",
               "label": "PROJ STAT 117",
-              "value": 5,
+              "value": 3,
               "projected": true
             },
             {
@@ -31700,103 +32296,103 @@
             {
               "id": "120",
               "label": "PROJ STAT 120",
-              "value": 30.90163773,
+              "value": 16.03086271,
               "projected": true
             },
             {
               "id": "121",
               "label": "PROJ STAT 121",
-              "value": 0.144797284,
+              "value": 0.145174209,
               "projected": true
             },
             {
               "id": "122",
               "label": "PROJ STAT 122",
-              "value": 0.268623927,
+              "value": 0.178213857,
               "projected": true
             },
             {
               "id": "123",
               "label": "PROJ STAT 123",
-              "value": 0.241661674,
+              "value": 0.099118943,
               "projected": true
             },
             {
               "id": "124",
               "label": "PROJ STAT 124",
-              "value": 0.14280008,
+              "value": 0.026031237,
               "projected": true
             },
             {
               "id": "125",
               "label": "PROJ STAT 125",
-              "value": 0.019073297,
+              "value": 0.002202643,
               "projected": true
             },
             {
               "id": "126",
               "label": "PROJ STAT 126",
-              "value": 30.90163773,
+              "value": 16.03086271,
               "projected": true
             },
             {
               "id": "127",
               "label": "PROJ STAT 127",
-              "value": 355.9474081,
+              "value": 309.5553611,
               "projected": true
             },
             {
               "id": "129",
               "label": "PROJ STAT 129",
-              "value": 0.017486885,
+              "value": 0.04006009,
               "projected": true
             },
             {
               "id": "130",
               "label": "PROJ STAT 130",
-              "value": 0.169872596,
+              "value": 0.320480721,
               "projected": true
             },
             {
               "id": "131",
               "label": "PROJ STAT 131",
-              "value": 0.197351986,
+              "value": 0.250375563,
               "projected": true
             },
             {
               "id": "132",
               "label": "PROJ STAT 132",
-              "value": 0.244816388,
+              "value": 0.215322984,
               "projected": true
             },
             {
               "id": "133",
               "label": "PROJ STAT 133",
-              "value": 0.197351986,
+              "value": 0.115172759,
               "projected": true
             },
             {
               "id": "134",
               "label": "PROJ STAT 134",
-              "value": 0.114913815,
+              "value": 0.04006009,
               "projected": true
             },
             {
               "id": "135",
               "label": "PROJ STAT 135",
-              "value": 0.044966275,
+              "value": 0.015022534,
               "projected": true
             },
             {
               "id": "136",
               "label": "PROJ STAT 136",
-              "value": 0.01324007,
+              "value": 0.003505258,
               "projected": true
             },
             {
               "id": "137",
               "label": "PROJ STAT 137",
-              "value": 355.9474081,
+              "value": 309.5553611,
               "projected": true
             },
             {
@@ -31812,165 +32408,6 @@
         }
       ],
       "bench": [
-        {
-          "id": "4426354",
-          "name": "George Pickens",
-          "team": "DAL",
-          "position": "WR",
-          "points": 0,
-          "scoringPeriodId": 15,
-          "projected": 14,
-          "gameStats": [],
-          "projectedGameStats": [
-            {
-              "id": "42",
-              "label": "PROJ RECEIVING YARDS",
-              "value": 67.40318706,
-              "projected": true
-            },
-            {
-              "id": "43",
-              "label": "PROJ RECEIVING TOUCHDOWNS",
-              "value": 0.354699977,
-              "projected": true
-            },
-            {
-              "id": "44",
-              "label": "PROJ STAT 44",
-              "value": 0.025732031,
-              "projected": true
-            },
-            {
-              "id": "45",
-              "label": "PROJ STAT 45",
-              "value": 0.012207167,
-              "projected": true
-            },
-            {
-              "id": "46",
-              "label": "PROJ STAT 46",
-              "value": 0.007977384,
-              "projected": true
-            },
-            {
-              "id": "47",
-              "label": "PROJ STAT 47",
-              "value": 13,
-              "projected": true
-            },
-            {
-              "id": "48",
-              "label": "PROJ STAT 48",
-              "value": 6,
-              "projected": true
-            },
-            {
-              "id": "49",
-              "label": "PROJ STAT 49",
-              "value": 3,
-              "projected": true
-            },
-            {
-              "id": "50",
-              "label": "PROJ STAT 50",
-              "value": 2,
-              "projected": true
-            },
-            {
-              "id": "51",
-              "label": "PROJ STAT 51",
-              "value": 1,
-              "projected": true
-            },
-            {
-              "id": "53",
-              "label": "PROJ RECEPTIONS",
-              "value": 5.167071448,
-              "projected": true
-            },
-            {
-              "id": "56",
-              "label": "PROJ STAT 56",
-              "value": 0.206518598,
-              "projected": true
-            },
-            {
-              "id": "57",
-              "label": "PROJ STAT 57",
-              "value": 0.00639,
-              "projected": true
-            },
-            {
-              "id": "58",
-              "label": "PROJ TARGETS",
-              "value": 8.199948744,
-              "projected": true
-            },
-            {
-              "id": "60",
-              "label": "PROJ STAT 60",
-              "value": 13.04475615,
-              "projected": true
-            },
-            {
-              "id": "61",
-              "label": "PROJ STAT 61",
-              "value": 67.40318706,
-              "projected": true
-            },
-            {
-              "id": "62",
-              "label": "PROJ STAT 62",
-              "value": 0.025732031,
-              "projected": true
-            },
-            {
-              "id": "67",
-              "label": "PROJ STAT 67",
-              "value": 0.086904648,
-              "projected": true
-            },
-            {
-              "id": "68",
-              "label": "PROJ STAT 68",
-              "value": 0.086904648,
-              "projected": true
-            },
-            {
-              "id": "71",
-              "label": "PROJ STAT 71",
-              "value": 0.048666603,
-              "projected": true
-            },
-            {
-              "id": "72",
-              "label": "PROJ FUMBLES LOST",
-              "value": 0.048666603,
-              "projected": true
-            },
-            {
-              "id": "73",
-              "label": "PROJ STAT 73",
-              "value": 0.048666603,
-              "projected": true
-            },
-            {
-              "id": "210",
-              "label": "PROJ STAT 210",
-              "value": 1,
-              "projected": true
-            },
-            {
-              "id": "213",
-              "label": "PROJ STAT 213",
-              "value": 3.113873851,
-              "projected": true
-            }
-          ],
-          "injuryStatus": "ACTIVE",
-          "headshot": "",
-          "starter": false
-        },
         {
           "id": "4431452",
           "name": "Drake Maye",
@@ -32273,6 +32710,219 @@
             }
           ],
           "injuryStatus": "",
+          "headshot": "",
+          "starter": false
+        },
+        {
+          "id": "4426388",
+          "name": "Jameson Williams",
+          "team": "DET",
+          "position": "WR",
+          "points": 0,
+          "scoringPeriodId": 15,
+          "projected": 12.2,
+          "gameStats": [],
+          "projectedGameStats": [
+            {
+              "id": "23",
+              "label": "PROJ RUSHING ATTEMPTS",
+              "value": 0.632470603,
+              "projected": true
+            },
+            {
+              "id": "24",
+              "label": "PROJ RUSHING YARDS",
+              "value": 3.952137744,
+              "projected": true
+            },
+            {
+              "id": "25",
+              "label": "PROJ RUSHING TOUCHDOWNS",
+              "value": 0.052834201,
+              "projected": true
+            },
+            {
+              "id": "35",
+              "label": "PROJ STAT 35",
+              "value": 0.001166676,
+              "projected": true
+            },
+            {
+              "id": "39",
+              "label": "PROJ STAT 39",
+              "value": 6.248729547,
+              "projected": true
+            },
+            {
+              "id": "40",
+              "label": "PROJ STAT 40",
+              "value": 3.952137744,
+              "projected": true
+            },
+            {
+              "id": "42",
+              "label": "PROJ RECEIVING YARDS",
+              "value": 57.92500785,
+              "projected": true
+            },
+            {
+              "id": "43",
+              "label": "PROJ RECEIVING TOUCHDOWNS",
+              "value": 0.29130031,
+              "projected": true
+            },
+            {
+              "id": "44",
+              "label": "PROJ STAT 44",
+              "value": 0.0073908,
+              "projected": true
+            },
+            {
+              "id": "45",
+              "label": "PROJ STAT 45",
+              "value": 0.017350739,
+              "projected": true
+            },
+            {
+              "id": "46",
+              "label": "PROJ STAT 46",
+              "value": 0.011338708,
+              "projected": true
+            },
+            {
+              "id": "47",
+              "label": "PROJ STAT 47",
+              "value": 11,
+              "projected": true
+            },
+            {
+              "id": "48",
+              "label": "PROJ STAT 48",
+              "value": 5,
+              "projected": true
+            },
+            {
+              "id": "49",
+              "label": "PROJ STAT 49",
+              "value": 2,
+              "projected": true
+            },
+            {
+              "id": "50",
+              "label": "PROJ STAT 50",
+              "value": 2,
+              "projected": true
+            },
+            {
+              "id": "51",
+              "label": "PROJ STAT 51",
+              "value": 1,
+              "projected": true
+            },
+            {
+              "id": "53",
+              "label": "PROJ RECEPTIONS",
+              "value": 4.016981321,
+              "projected": true
+            },
+            {
+              "id": "56",
+              "label": "PROJ STAT 56",
+              "value": 0.141999201,
+              "projected": true
+            },
+            {
+              "id": "57",
+              "label": "PROJ STAT 57",
+              "value": 0.00439,
+              "projected": true
+            },
+            {
+              "id": "58",
+              "label": "PROJ TARGETS",
+              "value": 6.442957758,
+              "projected": true
+            },
+            {
+              "id": "60",
+              "label": "PROJ STAT 60",
+              "value": 14.42003416,
+              "projected": true
+            },
+            {
+              "id": "61",
+              "label": "PROJ STAT 61",
+              "value": 57.92500785,
+              "projected": true
+            },
+            {
+              "id": "62",
+              "label": "PROJ STAT 62",
+              "value": 0.008337317,
+              "projected": true
+            },
+            {
+              "id": "66",
+              "label": "PROJ STAT 66",
+              "value": 0.006603996,
+              "projected": true
+            },
+            {
+              "id": "67",
+              "label": "PROJ STAT 67",
+              "value": 0.041943654,
+              "projected": true
+            },
+            {
+              "id": "68",
+              "label": "PROJ STAT 68",
+              "value": 0.04854765,
+              "projected": true
+            },
+            {
+              "id": "70",
+              "label": "PROJ STAT 70",
+              "value": 0.003037838,
+              "projected": true
+            },
+            {
+              "id": "71",
+              "label": "PROJ STAT 71",
+              "value": 0.023488446,
+              "projected": true
+            },
+            {
+              "id": "72",
+              "label": "PROJ FUMBLES LOST",
+              "value": 0.026526285,
+              "projected": true
+            },
+            {
+              "id": "73",
+              "label": "PROJ STAT 73",
+              "value": 0.026526285,
+              "projected": true
+            },
+            {
+              "id": "210",
+              "label": "PROJ STAT 210",
+              "value": 1,
+              "projected": true
+            },
+            {
+              "id": "212",
+              "label": "PROJ STAT 212",
+              "value": 0.333139546,
+              "projected": true
+            },
+            {
+              "id": "213",
+              "label": "PROJ STAT 213",
+              "value": 2.564434266,
+              "projected": true
+            }
+          ],
+          "injuryStatus": "ACTIVE",
           "headshot": "",
           "starter": false
         },
@@ -33025,7 +33675,7 @@
         "wins": 6,
         "losses": 8
       },
-      "total": 0,
+      "total": 15.3,
       "projected": 108.9,
       "starters": [
         {
@@ -33033,10 +33683,143 @@
           "name": "Christian McCaffrey",
           "team": "SF",
           "position": "RB",
-          "points": 0,
+          "points": 12.4,
           "scoringPeriodId": 15,
           "projected": 21.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 50,
+              "projected": false
+            },
+            {
+              "id": "43",
+              "label": "RECEIVING TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "45",
+              "label": "STAT 45",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "46",
+              "label": "STAT 46",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "47",
+              "label": "STAT 47",
+              "value": 10,
+              "projected": false
+            },
+            {
+              "id": "48",
+              "label": "STAT 48",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "49",
+              "label": "STAT 49",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "50",
+              "label": "STAT 50",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "51",
+              "label": "STAT 51",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 43,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 50,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 50,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -33726,10 +34509,77 @@
           "name": "Mike Evans",
           "team": "SF",
           "position": "WR",
-          "points": 0,
+          "points": 2.9,
           "scoringPeriodId": 15,
           "projected": 14.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 19,
+              "projected": false
+            },
+            {
+              "id": "47",
+              "label": "STAT 47",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "48",
+              "label": "STAT 48",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 19,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 19,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -33876,7 +34726,7 @@
               "projected": true
             }
           ],
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "headshot": "",
           "starter": true
         },
@@ -36063,7 +36913,7 @@
         "wins": 9,
         "losses": 5
       },
-      "total": 0,
+      "total": 8,
       "projected": 103.2,
       "starters": [
         {
@@ -37552,10 +38402,107 @@
           "name": "Chargers D/ST",
           "team": "LAC",
           "position": "DEF",
-          "points": 0,
+          "points": 8,
           "scoringPeriodId": 15,
           "projected": 2.5,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "89",
+              "label": "DEFENSE SACKS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "90",
+              "label": "DEFENSE INTERCEPTIONS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "91",
+              "label": "DEFENSE FUMBLES RECOVERED",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "92",
+              "label": "DEFENSE TOUCHDOWNS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "108",
+              "label": "STAT 108",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "109",
+              "label": "STAT 109",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "110",
+              "label": "STAT 110",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "114",
+              "label": "STAT 114",
+              "value": 48,
+              "projected": false
+            },
+            {
+              "id": "116",
+              "label": "STAT 116",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "117",
+              "label": "STAT 117",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "120",
+              "label": "STAT 120",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "127",
+              "label": "STAT 127",
+              "value": 73,
+              "projected": false
+            },
+            {
+              "id": "128",
+              "label": "STAT 128",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "187",
+              "label": "STAT 187",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "190",
+              "label": "STAT 190",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "89",
@@ -41835,7 +42782,7 @@
               "projected": true
             }
           ],
-          "injuryStatus": "QUESTIONABLE",
+          "injuryStatus": "ACTIVE",
           "headshot": "",
           "starter": false
         }
@@ -45225,7 +46172,7 @@
       "homeTeamId": "1",
       "awayTeamId": "2",
       "homeTotal": 0,
-      "awayTotal": 0,
+      "awayTotal": 6.76,
       "homeProjected": null,
       "awayProjected": null
     },
@@ -45233,7 +46180,7 @@
       "id": "86",
       "homeTeamId": "10",
       "awayTeamId": "3",
-      "homeTotal": 0,
+      "homeTotal": 8,
       "awayTotal": 0,
       "homeProjected": null,
       "awayProjected": null
@@ -45261,7 +46208,7 @@
       "homeTeamId": "5",
       "awayTeamId": "9",
       "homeTotal": 0,
-      "awayTotal": 0,
+      "awayTotal": 15.3,
       "homeProjected": null,
       "awayProjected": null
     },
