@@ -1,7 +1,7 @@
 {
   "ready": true,
   "source": "PRIVATE SYNC",
-  "savedAt": "2026-12-27T23:39:57.895Z",
+  "savedAt": "2026-12-28T03:21:16.735Z",
   "season": "2026",
   "leagueId": "919590140",
   "scoringPeriodId": 16,
@@ -15,7 +15,7 @@
       "wins": 9,
       "losses": 5
     },
-    "total": 189.6,
+    "total": 217.5,
     "projected": 116.8,
     "starters": [
       {
@@ -381,20 +381,20 @@
         "name": "Ashton Jeanty",
         "team": "LV",
         "position": "RB",
-        "points": 23.9,
+        "points": 25.7,
         "scoringPeriodId": 16,
         "projected": 19,
         "gameStats": [
           {
             "id": "23",
             "label": "RUSHING ATTEMPTS",
-            "value": 16,
+            "value": 19,
             "projected": false
           },
           {
             "id": "24",
             "label": "RUSHING YARDS",
-            "value": 83,
+            "value": 101,
             "projected": false
           },
           {
@@ -406,30 +406,36 @@
           {
             "id": "27",
             "label": "STAT 27",
-            "value": 16,
+            "value": 20,
             "projected": false
           },
           {
             "id": "28",
             "label": "STAT 28",
-            "value": 8,
+            "value": 10,
             "projected": false
           },
           {
             "id": "29",
             "label": "STAT 29",
-            "value": 4,
+            "value": 5,
             "projected": false
           },
           {
             "id": "30",
             "label": "STAT 30",
-            "value": 3,
+            "value": 4,
             "projected": false
           },
           {
             "id": "31",
             "label": "STAT 31",
+            "value": 2,
+            "projected": false
+          },
+          {
+            "id": "32",
+            "label": "STAT 32",
             "value": 1,
             "projected": false
           },
@@ -446,15 +452,21 @@
             "projected": false
           },
           {
+            "id": "37",
+            "label": "STAT 37",
+            "value": 1,
+            "projected": false
+          },
+          {
             "id": "39",
             "label": "STAT 39",
-            "value": 5.188,
+            "value": 5.316,
             "projected": false
           },
           {
             "id": "40",
             "label": "STAT 40",
-            "value": 83,
+            "value": 101,
             "projected": false
           },
           {
@@ -578,6 +590,12 @@
             "projected": false
           },
           {
+            "id": "155",
+            "label": "STAT 155",
+            "value": 1,
+            "projected": false
+          },
+          {
             "id": "158",
             "label": "STAT 158",
             "value": 6,
@@ -598,7 +616,7 @@
           {
             "id": "212",
             "label": "STAT 212",
-            "value": 3,
+            "value": 4,
             "projected": false
           },
           {
@@ -877,7 +895,7 @@
         "name": "Brock Bowers",
         "team": "LV",
         "position": "TE",
-        "points": 15.6,
+        "points": 19,
         "scoringPeriodId": 16,
         "projected": 17.4,
         "gameStats": [
@@ -908,25 +926,25 @@
           {
             "id": "41",
             "label": "RECEIVING TARGETS",
-            "value": 7,
+            "value": 9,
             "projected": false
           },
           {
             "id": "42",
             "label": "RECEIVING YARDS",
-            "value": 85,
+            "value": 99,
             "projected": false
           },
           {
             "id": "47",
             "label": "STAT 47",
-            "value": 17,
+            "value": 19,
             "projected": false
           },
           {
             "id": "48",
             "label": "STAT 48",
-            "value": 8,
+            "value": 9,
             "projected": false
           },
           {
@@ -950,7 +968,7 @@
           {
             "id": "53",
             "label": "RECEPTIONS",
-            "value": 7,
+            "value": 9,
             "projected": false
           },
           {
@@ -962,25 +980,31 @@
           {
             "id": "58",
             "label": "TARGETS",
-            "value": 7,
+            "value": 9,
             "projected": false
           },
           {
             "id": "59",
             "label": "STAT 59",
-            "value": 61,
+            "value": 62,
             "projected": false
           },
           {
             "id": "60",
             "label": "STAT 60",
-            "value": 12.143,
+            "value": 11,
             "projected": false
           },
           {
             "id": "61",
             "label": "STAT 61",
-            "value": 85,
+            "value": 99,
+            "projected": false
+          },
+          {
+            "id": "155",
+            "label": "STAT 155",
+            "value": 1,
             "projected": false
           },
           {
@@ -992,7 +1016,7 @@
           {
             "id": "213",
             "label": "STAT 213",
-            "value": 4,
+            "value": 5,
             "projected": false
           }
         ],
@@ -1397,10 +1421,149 @@
         "name": "Trevor Lawrence",
         "team": "JAX",
         "position": "QB",
-        "points": 0,
+        "points": 8.6,
         "scoringPeriodId": 16,
         "projected": 19.4,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "0",
+            "label": "PASSING ATTEMPTS",
+            "value": 15,
+            "projected": false
+          },
+          {
+            "id": "1",
+            "label": "PASSING COMPLETIONS",
+            "value": 9,
+            "projected": false
+          },
+          {
+            "id": "2",
+            "label": "INCOMPLETE PASSES",
+            "value": 6,
+            "projected": false
+          },
+          {
+            "id": "3",
+            "label": "PASSING YARDS",
+            "value": 110,
+            "projected": false
+          },
+          {
+            "id": "4",
+            "label": "PASSING TOUCHDOWNS",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "5",
+            "label": "STAT 5",
+            "value": 22,
+            "projected": false
+          },
+          {
+            "id": "6",
+            "label": "STAT 6",
+            "value": 11,
+            "projected": false
+          },
+          {
+            "id": "7",
+            "label": "STAT 7",
+            "value": 5,
+            "projected": false
+          },
+          {
+            "id": "8",
+            "label": "STAT 8",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "9",
+            "label": "STAT 9",
+            "value": 2,
+            "projected": false
+          },
+          {
+            "id": "10",
+            "label": "STAT 10",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "11",
+            "label": "STAT 11",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "13",
+            "label": "STAT 13",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "21",
+            "label": "STAT 21",
+            "value": 60,
+            "projected": false
+          },
+          {
+            "id": "22",
+            "label": "STAT 22",
+            "value": 110,
+            "projected": false
+          },
+          {
+            "id": "23",
+            "label": "RUSHING ATTEMPTS",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "24",
+            "label": "RUSHING YARDS",
+            "value": 2,
+            "projected": false
+          },
+          {
+            "id": "39",
+            "label": "STAT 39",
+            "value": 2,
+            "projected": false
+          },
+          {
+            "id": "40",
+            "label": "STAT 40",
+            "value": 2,
+            "projected": false
+          },
+          {
+            "id": "158",
+            "label": "STAT 158",
+            "value": 6,
+            "projected": false
+          },
+          {
+            "id": "175",
+            "label": "STAT 175",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "211",
+            "label": "STAT 211",
+            "value": 5,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "0",
@@ -1682,10 +1845,107 @@
         "name": "Jakobi Meyers",
         "team": "JAX",
         "position": "WR",
-        "points": 0,
+        "points": 14.1,
         "scoringPeriodId": 16,
         "projected": 11.5,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "41",
+            "label": "RECEIVING TARGETS",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "42",
+            "label": "RECEIVING YARDS",
+            "value": 41,
+            "projected": false
+          },
+          {
+            "id": "43",
+            "label": "RECEIVING TOUCHDOWNS",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "47",
+            "label": "STAT 47",
+            "value": 8,
+            "projected": false
+          },
+          {
+            "id": "48",
+            "label": "STAT 48",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "49",
+            "label": "STAT 49",
+            "value": 2,
+            "projected": false
+          },
+          {
+            "id": "50",
+            "label": "STAT 50",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "53",
+            "label": "RECEPTIONS",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "58",
+            "label": "TARGETS",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "59",
+            "label": "STAT 59",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "60",
+            "label": "STAT 60",
+            "value": 10.25,
+            "projected": false
+          },
+          {
+            "id": "61",
+            "label": "STAT 61",
+            "value": 41,
+            "projected": false
+          },
+          {
+            "id": "158",
+            "label": "STAT 158",
+            "value": 6,
+            "projected": false
+          },
+          {
+            "id": "183",
+            "label": "STAT 183",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "213",
+            "label": "STAT 213",
+            "value": 2,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "42",
@@ -3018,10 +3278,47 @@
         "name": "Chris Rodriguez Jr.",
         "team": "JAX",
         "position": "RB",
-        "points": 0,
+        "points": 0.3,
         "scoringPeriodId": 16,
         "projected": 1.8,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "23",
+            "label": "RUSHING ATTEMPTS",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "24",
+            "label": "RUSHING YARDS",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "39",
+            "label": "STAT 39",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "40",
+            "label": "STAT 40",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "212",
+            "label": "STAT 212",
+            "value": 1,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "23",
@@ -3884,7 +4181,32 @@
         "points": 0,
         "scoringPeriodId": 16,
         "projected": 5.3,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "114",
+            "label": "STAT 114",
+            "value": 96,
+            "projected": false
+          },
+          {
+            "id": "116",
+            "label": "STAT 116",
+            "value": 9,
+            "projected": false
+          },
+          {
+            "id": "117",
+            "label": "STAT 117",
+            "value": 3,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "42",
@@ -4380,7 +4702,7 @@
       "wins": 8,
       "losses": 6
     },
-    "total": 249.1,
+    "total": 250.5,
     "projected": 124.5,
     "starters": [
       {
@@ -5618,10 +5940,59 @@
         "name": "Parker Washington",
         "team": "JAX",
         "position": "WR",
-        "points": 0,
+        "points": 1.4,
         "scoringPeriodId": 16,
         "projected": 16.7,
-        "gameStats": [],
+        "gameStats": [
+          {
+            "id": "41",
+            "label": "RECEIVING TARGETS",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "42",
+            "label": "RECEIVING YARDS",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "53",
+            "label": "RECEPTIONS",
+            "value": 1,
+            "projected": false
+          },
+          {
+            "id": "58",
+            "label": "TARGETS",
+            "value": 5,
+            "projected": false
+          },
+          {
+            "id": "59",
+            "label": "STAT 59",
+            "value": 7,
+            "projected": false
+          },
+          {
+            "id": "60",
+            "label": "STAT 60",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "61",
+            "label": "STAT 61",
+            "value": 4,
+            "projected": false
+          },
+          {
+            "id": "210",
+            "label": "STAT 210",
+            "value": 1,
+            "projected": false
+          }
+        ],
         "projectedGameStats": [
           {
             "id": "42",
@@ -13182,6 +13553,12 @@
               "projected": false
             },
             {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "210",
               "label": "STAT 210",
               "value": 1,
@@ -13349,7 +13726,7 @@
           "name": "Chiefs D/ST",
           "team": "KC",
           "position": "DEF",
-          "points": 8,
+          "points": 14,
           "scoringPeriodId": 16,
           "projected": 3.6,
           "gameStats": [
@@ -13380,19 +13757,31 @@
             {
               "id": "95",
               "label": "POINTS ALLOWED",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "96",
+              "label": "YARDS ALLOWED",
               "value": 1,
               "projected": false
             },
             {
               "id": "99",
               "label": "STAT 99",
-              "value": 1,
+              "value": 3,
               "projected": false
             },
             {
               "id": "100",
               "label": "STAT 100",
-              "value": 2,
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "106",
+              "label": "STAT 106",
+              "value": 1,
               "projected": false
             },
             {
@@ -13404,25 +13793,25 @@
             {
               "id": "108",
               "label": "STAT 108",
-              "value": 27,
+              "value": 33,
               "projected": false
             },
             {
               "id": "109",
               "label": "STAT 109",
-              "value": 49,
+              "value": 55,
               "projected": false
             },
             {
               "id": "110",
               "label": "STAT 110",
-              "value": 16,
+              "value": 18,
               "projected": false
             },
             {
               "id": "111",
               "label": "STAT 111",
-              "value": 9,
+              "value": 11,
               "projected": false
             },
             {
@@ -13434,13 +13823,13 @@
             {
               "id": "113",
               "label": "STAT 113",
-              "value": 7,
+              "value": 9,
               "projected": false
             },
             {
               "id": "114",
               "label": "STAT 114",
-              "value": 54,
+              "value": 82,
               "projected": false
             },
             {
@@ -13452,13 +13841,13 @@
             {
               "id": "116",
               "label": "STAT 116",
-              "value": 5,
+              "value": 8,
               "projected": false
             },
             {
               "id": "117",
               "label": "STAT 117",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
@@ -13482,12 +13871,18 @@
             {
               "id": "127",
               "label": "STAT 127",
-              "value": 215,
+              "value": 221,
               "projected": false
             },
             {
               "id": "130",
               "label": "STAT 130",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
               "value": 1,
               "projected": false
             },
@@ -15565,7 +15960,7 @@
         "wins": 7,
         "losses": 7
       },
-      "total": 219.2,
+      "total": 228,
       "projected": 118,
       "starters": [
         {
@@ -16211,80 +16606,80 @@
           "name": "Brock Purdy",
           "team": "SF",
           "position": "QB",
-          "points": 5.8,
+          "points": 2.6,
           "scoringPeriodId": 16,
           "projected": 19.2,
           "gameStats": [
             {
               "id": "0",
               "label": "PASSING ATTEMPTS",
-              "value": 29,
+              "value": 33,
               "projected": false
             },
             {
               "id": "1",
               "label": "PASSING COMPLETIONS",
-              "value": 17,
+              "value": 20,
               "projected": false
             },
             {
               "id": "2",
               "label": "INCOMPLETE PASSES",
-              "value": 12,
+              "value": 13,
               "projected": false
             },
             {
               "id": "3",
               "label": "PASSING YARDS",
-              "value": 185,
+              "value": 206,
               "projected": false
             },
             {
               "id": "5",
               "label": "STAT 5",
-              "value": 37,
+              "value": 41,
               "projected": false
             },
             {
               "id": "6",
               "label": "STAT 6",
-              "value": 18,
+              "value": 20,
               "projected": false
             },
             {
               "id": "7",
               "label": "STAT 7",
-              "value": 9,
+              "value": 10,
               "projected": false
             },
             {
               "id": "8",
               "label": "STAT 8",
-              "value": 7,
+              "value": 8,
               "projected": false
             },
             {
               "id": "9",
               "label": "STAT 9",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "10",
               "label": "STAT 10",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "11",
               "label": "STAT 11",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "12",
               "label": "STAT 12",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
@@ -16302,19 +16697,19 @@
             {
               "id": "20",
               "label": "SACKS TAKEN",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "21",
               "label": "STAT 21",
-              "value": 58.62,
+              "value": 60.61,
               "projected": false
             },
             {
               "id": "22",
               "label": "STAT 22",
-              "value": 185,
+              "value": 206,
               "projected": false
             },
             {
@@ -16344,7 +16739,7 @@
             {
               "id": "64",
               "label": "STAT 64",
-              "value": 1,
+              "value": 3,
               "projected": false
             },
             {
@@ -16362,12 +16757,24 @@
             {
               "id": "68",
               "label": "STAT 68",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "72",
+              "label": "FUMBLES LOST",
               "value": 1,
               "projected": false
             },
             {
               "id": "73",
               "label": "STAT 73",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "156",
+              "label": "STAT 156",
               "value": 1,
               "projected": false
             },
@@ -16380,7 +16787,7 @@
             {
               "id": "211",
               "label": "STAT 211",
-              "value": 9,
+              "value": 10,
               "projected": false
             }
           ],
@@ -16671,10 +17078,155 @@
           "name": "Cam Little",
           "team": "JAX",
           "position": "K",
-          "points": 0,
+          "points": 12,
           "scoringPeriodId": 16,
           "projected": 11.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "74",
+              "label": "STAT 74",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "75",
+              "label": "STAT 75",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "83",
+              "label": "STAT 83",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "84",
+              "label": "STAT 84",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "86",
+              "label": "STAT 86",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "87",
+              "label": "STAT 87",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "198",
+              "label": "STAT 198",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "199",
+              "label": "STAT 199",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "214",
+              "label": "STAT 214",
+              "value": 105,
+              "projected": false
+            },
+            {
+              "id": "216",
+              "label": "STAT 216",
+              "value": 105,
+              "projected": false
+            },
+            {
+              "id": "217",
+              "label": "STAT 217",
+              "value": 21,
+              "projected": false
+            },
+            {
+              "id": "218",
+              "label": "STAT 218",
+              "value": 10,
+              "projected": false
+            },
+            {
+              "id": "219",
+              "label": "STAT 219",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "220",
+              "label": "STAT 220",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "221",
+              "label": "STAT 221",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "222",
+              "label": "STAT 222",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "229",
+              "label": "STAT 229",
+              "value": 21,
+              "projected": false
+            },
+            {
+              "id": "230",
+              "label": "STAT 230",
+              "value": 10,
+              "projected": false
+            },
+            {
+              "id": "231",
+              "label": "STAT 231",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "232",
+              "label": "STAT 232",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "233",
+              "label": "STAT 233",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "234",
+              "label": "STAT 234",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "74",
@@ -17304,6 +17856,12 @@
               "id": "61",
               "label": "STAT 61",
               "value": 8,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
               "projected": false
             },
             {
@@ -19012,62 +19570,62 @@
           "name": "Patrick Mahomes",
           "team": "KC",
           "position": "QB",
-          "points": 8.3,
+          "points": 13.8,
           "scoringPeriodId": 16,
           "projected": 15,
           "gameStats": [
             {
               "id": "0",
               "label": "PASSING ATTEMPTS",
-              "value": 28,
+              "value": 35,
               "projected": false
             },
             {
               "id": "1",
               "label": "PASSING COMPLETIONS",
-              "value": 17,
+              "value": 23,
               "projected": false
             },
             {
               "id": "2",
               "label": "INCOMPLETE PASSES",
-              "value": 11,
+              "value": 12,
               "projected": false
             },
             {
               "id": "3",
               "label": "PASSING YARDS",
-              "value": 155,
+              "value": 196,
               "projected": false
             },
             {
               "id": "4",
               "label": "PASSING TOUCHDOWNS",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "5",
               "label": "STAT 5",
-              "value": 31,
+              "value": 39,
               "projected": false
             },
             {
               "id": "6",
               "label": "STAT 6",
-              "value": 15,
+              "value": 19,
               "projected": false
             },
             {
               "id": "7",
               "label": "STAT 7",
-              "value": 7,
+              "value": 9,
               "projected": false
             },
             {
               "id": "8",
               "label": "STAT 8",
-              "value": 6,
+              "value": 7,
               "projected": false
             },
             {
@@ -19085,13 +19643,13 @@
             {
               "id": "11",
               "label": "STAT 11",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "12",
               "label": "STAT 12",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
@@ -19115,36 +19673,24 @@
             {
               "id": "21",
               "label": "STAT 21",
-              "value": 60.71,
+              "value": 65.71,
               "projected": false
             },
             {
               "id": "22",
               "label": "STAT 22",
-              "value": 155,
+              "value": 196,
               "projected": false
             },
             {
               "id": "23",
               "label": "RUSHING ATTEMPTS",
-              "value": 1,
+              "value": 5,
               "projected": false
             },
             {
-              "id": "24",
-              "label": "RUSHING YARDS",
-              "value": 1,
-              "projected": false
-            },
-            {
-              "id": "39",
-              "label": "STAT 39",
-              "value": 1,
-              "projected": false
-            },
-            {
-              "id": "40",
-              "label": "STAT 40",
+              "id": "33",
+              "label": "STAT 33",
               "value": 1,
               "projected": false
             },
@@ -19161,15 +19707,21 @@
               "projected": false
             },
             {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "158",
               "label": "STAT 158",
-              "value": 6,
+              "value": 12,
               "projected": false
             },
             {
               "id": "175",
               "label": "STAT 175",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
@@ -19181,7 +19733,7 @@
             {
               "id": "211",
               "label": "STAT 211",
-              "value": 8,
+              "value": 11,
               "projected": false
             }
           ],
@@ -19686,7 +20238,7 @@
           "name": "49ers D/ST",
           "team": "SF",
           "position": "DEF",
-          "points": 8,
+          "points": 5,
           "scoringPeriodId": 16,
           "projected": 5.2,
           "gameStats": [
@@ -19705,7 +20257,7 @@
             {
               "id": "91",
               "label": "DEFENSE FUMBLES RECOVERED",
-              "value": 1,
+              "value": 0,
               "projected": false
             },
             {
@@ -19735,37 +20287,37 @@
             {
               "id": "107",
               "label": "STAT 107",
-              "value": 26,
+              "value": 36,
               "projected": false
             },
             {
               "id": "108",
               "label": "STAT 108",
-              "value": 29,
+              "value": 39,
               "projected": false
             },
             {
               "id": "109",
               "label": "STAT 109",
-              "value": 55,
+              "value": 75,
               "projected": false
             },
             {
               "id": "110",
               "label": "STAT 110",
-              "value": 18,
+              "value": 25,
               "projected": false
             },
             {
               "id": "111",
               "label": "STAT 111",
-              "value": 11,
+              "value": 15,
               "projected": false
             },
             {
               "id": "112",
               "label": "STAT 112",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
@@ -19777,7 +20329,7 @@
             {
               "id": "114",
               "label": "STAT 114",
-              "value": 53,
+              "value": 79,
               "projected": false
             },
             {
@@ -19789,13 +20341,13 @@
             {
               "id": "116",
               "label": "STAT 116",
-              "value": 5,
+              "value": 7,
               "projected": false
             },
             {
               "id": "117",
               "label": "STAT 117",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
@@ -19807,13 +20359,19 @@
             {
               "id": "120",
               "label": "STAT 120",
-              "value": 13,
+              "value": 20,
+              "projected": false
+            },
+            {
+              "id": "121",
+              "label": "STAT 121",
+              "value": 1,
               "projected": false
             },
             {
               "id": "127",
               "label": "STAT 127",
-              "value": 225,
+              "value": 299,
               "projected": false
             },
             {
@@ -19823,14 +20381,20 @@
               "projected": false
             },
             {
-              "id": "187",
-              "label": "STAT 187",
-              "value": 13,
+              "id": "156",
+              "label": "STAT 156",
+              "value": 1,
               "projected": false
             },
             {
-              "id": "190",
-              "label": "STAT 190",
+              "id": "187",
+              "label": "STAT 187",
+              "value": 20,
+              "projected": false
+            },
+            {
+              "id": "192",
+              "label": "STAT 192",
               "value": 1,
               "projected": false
             },
@@ -20842,7 +21406,7 @@
         "wins": 8,
         "losses": 6
       },
-      "total": 249.1,
+      "total": 250.5,
       "projected": 124.5,
       "starters": [
         {
@@ -22080,10 +22644,59 @@
           "name": "Parker Washington",
           "team": "JAX",
           "position": "WR",
-          "points": 0,
+          "points": 1.4,
           "scoringPeriodId": 16,
           "projected": 16.7,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -26061,7 +26674,7 @@
         "wins": 2,
         "losses": 12
       },
-      "total": 123.9,
+      "total": 133.3,
       "projected": 85.5,
       "starters": [
         {
@@ -26083,86 +26696,98 @@
           "name": "Kenneth Walker III",
           "team": "KC",
           "position": "RB",
-          "points": 7.7,
+          "points": 17.1,
           "scoringPeriodId": 16,
           "projected": 19.5,
           "gameStats": [
             {
               "id": "23",
               "label": "RUSHING ATTEMPTS",
-              "value": 14,
+              "value": 20,
               "projected": false
             },
             {
               "id": "24",
               "label": "RUSHING YARDS",
-              "value": 44,
+              "value": 65,
               "projected": false
             },
             {
               "id": "27",
               "label": "STAT 27",
-              "value": 8,
+              "value": 13,
               "projected": false
             },
             {
               "id": "28",
               "label": "STAT 28",
-              "value": 4,
+              "value": 6,
               "projected": false
             },
             {
               "id": "29",
               "label": "STAT 29",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
               "id": "30",
               "label": "STAT 30",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "31",
+              "label": "STAT 31",
               "value": 1,
               "projected": false
             },
             {
               "id": "33",
               "label": "STAT 33",
-              "value": 2,
+              "value": 4,
               "projected": false
             },
             {
               "id": "34",
               "label": "STAT 34",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "39",
               "label": "STAT 39",
-              "value": 3.143,
+              "value": 3.25,
               "projected": false
             },
             {
               "id": "40",
               "label": "STAT 40",
-              "value": 44,
+              "value": 65,
               "projected": false
             },
             {
               "id": "41",
               "label": "RECEIVING TARGETS",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
               "id": "42",
               "label": "RECEIVING YARDS",
-              "value": 13,
+              "value": 16,
+              "projected": false
+            },
+            {
+              "id": "43",
+              "label": "RECEIVING TOUCHDOWNS",
+              "value": 1,
               "projected": false
             },
             {
               "id": "47",
               "label": "STAT 47",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
@@ -26174,31 +26799,49 @@
             {
               "id": "53",
               "label": "RECEPTIONS",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
               "id": "58",
               "label": "TARGETS",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "59",
               "label": "STAT 59",
-              "value": 13,
+              "value": 18,
               "projected": false
             },
             {
               "id": "60",
               "label": "STAT 60",
-              "value": 6.5,
+              "value": 5.333,
               "projected": false
             },
             {
               "id": "61",
               "label": "STAT 61",
-              "value": 13,
+              "value": 16,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "183",
+              "label": "STAT 183",
+              "value": 1,
               "projected": false
             },
             {
@@ -26210,7 +26853,13 @@
             {
               "id": "212",
               "label": "STAT 212",
-              "value": 4,
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 1,
               "projected": false
             }
           ],
@@ -28106,6 +28755,12 @@
               "id": "61",
               "label": "STAT 61",
               "value": 79,
+              "projected": false
+            },
+            {
+              "id": "156",
+              "label": "STAT 156",
+              "value": 1,
               "projected": false
             },
             {
@@ -31739,6 +32394,12 @@
               "projected": false
             },
             {
+              "id": "156",
+              "label": "STAT 156",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "210",
               "label": "STAT 210",
               "value": 1,
@@ -32910,10 +33571,95 @@
           "name": "Bhayshul Tuten",
           "team": "JAX",
           "position": "RB",
-          "points": 0,
+          "points": 9.6,
           "scoringPeriodId": 16,
           "projected": 18.2,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 9,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 36,
+              "projected": false
+            },
+            {
+              "id": "25",
+              "label": "RUSHING TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "27",
+              "label": "STAT 27",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "28",
+              "label": "STAT 28",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "29",
+              "label": "STAT 29",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "30",
+              "label": "STAT 30",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "33",
+              "label": "STAT 33",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 36,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "180",
+              "label": "STAT 180",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 2,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -33165,10 +33911,143 @@
           "name": "Brandon Aubrey",
           "team": "DAL",
           "position": "K",
-          "points": 0,
+          "points": 7,
           "scoringPeriodId": 16,
           "projected": 8.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "74",
+              "label": "STAT 74",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "75",
+              "label": "STAT 75",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "83",
+              "label": "STAT 83",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "84",
+              "label": "STAT 84",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "86",
+              "label": "STAT 86",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "87",
+              "label": "STAT 87",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "198",
+              "label": "STAT 198",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "199",
+              "label": "STAT 199",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "214",
+              "label": "STAT 214",
+              "value": 53,
+              "projected": false
+            },
+            {
+              "id": "216",
+              "label": "STAT 216",
+              "value": 53,
+              "projected": false
+            },
+            {
+              "id": "217",
+              "label": "STAT 217",
+              "value": 10,
+              "projected": false
+            },
+            {
+              "id": "218",
+              "label": "STAT 218",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "219",
+              "label": "STAT 219",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "220",
+              "label": "STAT 220",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "221",
+              "label": "STAT 221",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "229",
+              "label": "STAT 229",
+              "value": 10,
+              "projected": false
+            },
+            {
+              "id": "230",
+              "label": "STAT 230",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "231",
+              "label": "STAT 231",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "232",
+              "label": "STAT 232",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "233",
+              "label": "STAT 233",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "74",
@@ -35138,7 +36017,7 @@
         "wins": 9,
         "losses": 5
       },
-      "total": 167.8,
+      "total": 181.3,
       "projected": 103.5,
       "starters": [
         {
@@ -35950,10 +36829,155 @@
           "name": "Dak Prescott",
           "team": "DAL",
           "position": "QB",
-          "points": 0,
+          "points": 13.4,
           "scoringPeriodId": 16,
           "projected": 18,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "0",
+              "label": "PASSING ATTEMPTS",
+              "value": 23,
+              "projected": false
+            },
+            {
+              "id": "1",
+              "label": "PASSING COMPLETIONS",
+              "value": 17,
+              "projected": false
+            },
+            {
+              "id": "2",
+              "label": "INCOMPLETE PASSES",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "3",
+              "label": "PASSING YARDS",
+              "value": 186,
+              "projected": false
+            },
+            {
+              "id": "4",
+              "label": "PASSING TOUCHDOWNS",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "5",
+              "label": "STAT 5",
+              "value": 37,
+              "projected": false
+            },
+            {
+              "id": "6",
+              "label": "STAT 6",
+              "value": 18,
+              "projected": false
+            },
+            {
+              "id": "7",
+              "label": "STAT 7",
+              "value": 9,
+              "projected": false
+            },
+            {
+              "id": "8",
+              "label": "STAT 8",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "9",
+              "label": "STAT 9",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "10",
+              "label": "STAT 10",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "11",
+              "label": "STAT 11",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "12",
+              "label": "STAT 12",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "13",
+              "label": "STAT 13",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "20",
+              "label": "SACKS TAKEN",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "21",
+              "label": "STAT 21",
+              "value": 73.91,
+              "projected": false
+            },
+            {
+              "id": "22",
+              "label": "STAT 22",
+              "value": 186,
+              "projected": false
+            },
+            {
+              "id": "64",
+              "label": "STAT 64",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "73",
+              "label": "STAT 73",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 12,
+              "projected": false
+            },
+            {
+              "id": "175",
+              "label": "STAT 175",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "176",
+              "label": "STAT 176",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "211",
+              "label": "STAT 211",
+              "value": 9,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "0",
@@ -36940,6 +37964,12 @@
             {
               "id": "87",
               "label": "STAT 87",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
               "value": 1,
               "projected": false
             },
@@ -38280,20 +39310,20 @@
           "name": "Fernando Mendoza",
           "team": "LV",
           "position": "QB",
-          "points": 9.8,
+          "points": 11.2,
           "scoringPeriodId": 16,
           "projected": 21.2,
           "gameStats": [
             {
               "id": "0",
               "label": "PASSING ATTEMPTS",
-              "value": 33,
+              "value": 35,
               "projected": false
             },
             {
               "id": "1",
               "label": "PASSING COMPLETIONS",
-              "value": 27,
+              "value": 29,
               "projected": false
             },
             {
@@ -38305,25 +39335,25 @@
             {
               "id": "3",
               "label": "PASSING YARDS",
-              "value": 227,
+              "value": 241,
               "projected": false
             },
             {
               "id": "5",
               "label": "STAT 5",
-              "value": 45,
+              "value": 48,
               "projected": false
             },
             {
               "id": "6",
               "label": "STAT 6",
-              "value": 22,
+              "value": 24,
               "projected": false
             },
             {
               "id": "7",
               "label": "STAT 7",
-              "value": 11,
+              "value": 12,
               "projected": false
             },
             {
@@ -38365,49 +39395,67 @@
             {
               "id": "21",
               "label": "STAT 21",
-              "value": 81.82,
+              "value": 82.86,
               "projected": false
             },
             {
               "id": "22",
               "label": "STAT 22",
-              "value": 227,
+              "value": 241,
               "projected": false
             },
             {
               "id": "23",
               "label": "RUSHING ATTEMPTS",
-              "value": 2,
+              "value": 6,
               "projected": false
             },
             {
               "id": "24",
               "label": "RUSHING YARDS",
-              "value": 7,
+              "value": 16,
               "projected": false
             },
             {
               "id": "27",
               "label": "STAT 27",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "28",
+              "label": "STAT 28",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "33",
+              "label": "STAT 33",
               "value": 1,
               "projected": false
             },
             {
               "id": "39",
               "label": "STAT 39",
-              "value": 3.5,
+              "value": 2.667,
               "projected": false
             },
             {
               "id": "40",
               "label": "STAT 40",
-              "value": 7,
+              "value": 16,
               "projected": false
             },
             {
               "id": "64",
               "label": "STAT 64",
               "value": 2,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
               "projected": false
             },
             {
@@ -38419,7 +39467,13 @@
             {
               "id": "211",
               "label": "STAT 211",
-              "value": 14,
+              "value": 15,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 1,
               "projected": false
             }
           ],
@@ -38948,7 +40002,7 @@
         "wins": 7,
         "losses": 7
       },
-      "total": 152.1,
+      "total": 165.2,
       "projected": 125.10000000000001,
       "starters": [
         {
@@ -38956,10 +40010,95 @@
           "name": "CeeDee Lamb",
           "team": "DAL",
           "position": "WR",
-          "points": 0,
+          "points": 9.5,
           "scoringPeriodId": 16,
           "projected": 19.6,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 65,
+              "projected": false
+            },
+            {
+              "id": "47",
+              "label": "STAT 47",
+              "value": 13,
+              "projected": false
+            },
+            {
+              "id": "48",
+              "label": "STAT 48",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "49",
+              "label": "STAT 49",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "50",
+              "label": "STAT 50",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "51",
+              "label": "STAT 51",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 22,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 21.667,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 65,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 2,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -39115,10 +40254,83 @@
           "name": "Javonte Williams",
           "team": "DAL",
           "position": "RB",
-          "points": 0,
+          "points": 3.6,
           "scoringPeriodId": 16,
           "projected": 16.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 36,
+              "projected": false
+            },
+            {
+              "id": "27",
+              "label": "STAT 27",
+              "value": 7,
+              "projected": false
+            },
+            {
+              "id": "28",
+              "label": "STAT 28",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "29",
+              "label": "STAT 29",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "30",
+              "label": "STAT 30",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "33",
+              "label": "STAT 33",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 5.143,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 36,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 3,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -40252,7 +41464,7 @@
             {
               "id": "58",
               "label": "TARGETS",
-              "value": 5,
+              "value": 6,
               "projected": false
             },
             {
@@ -40271,6 +41483,12 @@
               "id": "61",
               "label": "STAT 61",
               "value": 42,
+              "projected": false
+            },
+            {
+              "id": "156",
+              "label": "STAT 156",
+              "value": 1,
               "projected": false
             },
             {
@@ -41763,20 +42981,20 @@
           "name": "Rashee Rice",
           "team": "KC",
           "position": "WR",
-          "points": 14.6,
+          "points": 19.6,
           "scoringPeriodId": 16,
           "projected": 8.8,
           "gameStats": [
             {
               "id": "41",
               "label": "RECEIVING TARGETS",
-              "value": 5,
+              "value": 8,
               "projected": false
             },
             {
               "id": "42",
               "label": "RECEIVING YARDS",
-              "value": 36,
+              "value": 56,
               "projected": false
             },
             {
@@ -41788,31 +43006,37 @@
             {
               "id": "47",
               "label": "STAT 47",
-              "value": 7,
+              "value": 11,
               "projected": false
             },
             {
               "id": "48",
               "label": "STAT 48",
-              "value": 3,
+              "value": 5,
               "projected": false
             },
             {
               "id": "49",
               "label": "STAT 49",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "50",
               "label": "STAT 50",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "51",
+              "label": "STAT 51",
               "value": 1,
               "projected": false
             },
             {
               "id": "53",
               "label": "RECEPTIONS",
-              "value": 5,
+              "value": 8,
               "projected": false
             },
             {
@@ -41824,25 +43048,31 @@
             {
               "id": "58",
               "label": "TARGETS",
-              "value": 6,
+              "value": 9,
               "projected": false
             },
             {
               "id": "59",
               "label": "STAT 59",
-              "value": 28,
+              "value": 49,
               "projected": false
             },
             {
               "id": "60",
               "label": "STAT 60",
-              "value": 7.2,
+              "value": 7,
               "projected": false
             },
             {
               "id": "61",
               "label": "STAT 61",
-              "value": 36,
+              "value": 56,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
               "projected": false
             },
             {
@@ -41866,7 +43096,7 @@
             {
               "id": "213",
               "label": "STAT 213",
-              "value": 2,
+              "value": 3,
               "projected": false
             }
           ],
@@ -44168,7 +45398,7 @@
         "wins": 7,
         "losses": 7
       },
-      "total": 175.9,
+      "total": 208.6,
       "projected": 125.19999999999999,
       "starters": [
         {
@@ -44606,10 +45836,125 @@
           "name": "George Pickens",
           "team": "DAL",
           "position": "WR",
-          "points": 0,
+          "points": 26.3,
           "scoringPeriodId": 16,
           "projected": 14.5,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 63,
+              "projected": false
+            },
+            {
+              "id": "43",
+              "label": "RECEIVING TOUCHDOWNS",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "47",
+              "label": "STAT 47",
+              "value": 12,
+              "projected": false
+            },
+            {
+              "id": "48",
+              "label": "STAT 48",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "49",
+              "label": "STAT 49",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "50",
+              "label": "STAT 50",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "51",
+              "label": "STAT 51",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "54",
+              "label": "STAT 54",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 16,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 7.875,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 63,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 12,
+              "projected": false
+            },
+            {
+              "id": "183",
+              "label": "STAT 183",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "184",
+              "label": "STAT 184",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 4,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -44765,32 +46110,38 @@
           "name": "Tony Pollard",
           "team": "TEN",
           "position": "RB",
-          "points": 14.1,
+          "points": 20.5,
           "scoringPeriodId": 16,
           "projected": 22.1,
           "gameStats": [
             {
               "id": "23",
               "label": "RUSHING ATTEMPTS",
-              "value": 17,
+              "value": 19,
               "projected": false
             },
             {
               "id": "24",
               "label": "RUSHING YARDS",
-              "value": 47,
+              "value": 51,
+              "projected": false
+            },
+            {
+              "id": "25",
+              "label": "RUSHING TOUCHDOWNS",
+              "value": 1,
               "projected": false
             },
             {
               "id": "27",
               "label": "STAT 27",
-              "value": 9,
+              "value": 10,
               "projected": false
             },
             {
               "id": "28",
               "label": "STAT 28",
-              "value": 4,
+              "value": 5,
               "projected": false
             },
             {
@@ -44802,6 +46153,12 @@
             {
               "id": "30",
               "label": "STAT 30",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "31",
+              "label": "STAT 31",
               "value": 1,
               "projected": false
             },
@@ -44820,13 +46177,13 @@
             {
               "id": "39",
               "label": "STAT 39",
-              "value": 2.765,
+              "value": 2.684,
               "projected": false
             },
             {
               "id": "40",
               "label": "STAT 40",
-              "value": 47,
+              "value": 51,
               "projected": false
             },
             {
@@ -44886,7 +46243,7 @@
             {
               "id": "59",
               "label": "STAT 59",
-              "value": 50,
+              "value": 51,
               "projected": false
             },
             {
@@ -44902,6 +46259,24 @@
               "projected": false
             },
             {
+              "id": "156",
+              "label": "STAT 156",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "179",
+              "label": "STAT 179",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "210",
               "label": "STAT 210",
               "value": 1,
@@ -44910,13 +46285,13 @@
             {
               "id": "212",
               "label": "STAT 212",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
               "id": "213",
               "label": "STAT 213",
-              "value": 1,
+              "value": 2,
               "projected": false
             }
           ],
@@ -48418,10 +49793,125 @@
           "name": "Brenton Strange",
           "team": "JAX",
           "position": "TE",
-          "points": 0,
+          "points": 7.5,
           "scoringPeriodId": 16,
           "projected": 7.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "27",
+              "label": "STAT 27",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 40,
+              "projected": false
+            },
+            {
+              "id": "47",
+              "label": "STAT 47",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "48",
+              "label": "STAT 48",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "49",
+              "label": "STAT 49",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "50",
+              "label": "STAT 50",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 27,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 13.333,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 40,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 2,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -48565,86 +50055,86 @@
           "name": "Cam Ward",
           "team": "TEN",
           "position": "QB",
-          "points": 6.7,
+          "points": 8.5,
           "scoringPeriodId": 16,
           "projected": 20.8,
           "gameStats": [
             {
               "id": "0",
               "label": "PASSING ATTEMPTS",
-              "value": 27,
+              "value": 35,
               "projected": false
             },
             {
               "id": "1",
               "label": "PASSING COMPLETIONS",
-              "value": 16,
+              "value": 20,
               "projected": false
             },
             {
               "id": "2",
               "label": "INCOMPLETE PASSES",
-              "value": 11,
+              "value": 15,
               "projected": false
             },
             {
               "id": "3",
               "label": "PASSING YARDS",
-              "value": 179,
+              "value": 225,
               "projected": false
             },
             {
               "id": "5",
               "label": "STAT 5",
-              "value": 35,
+              "value": 45,
               "projected": false
             },
             {
               "id": "6",
               "label": "STAT 6",
-              "value": 17,
+              "value": 22,
               "projected": false
             },
             {
               "id": "7",
               "label": "STAT 7",
-              "value": 8,
+              "value": 11,
               "projected": false
             },
             {
               "id": "8",
               "label": "STAT 8",
-              "value": 7,
+              "value": 9,
               "projected": false
             },
             {
               "id": "9",
               "label": "STAT 9",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "10",
               "label": "STAT 10",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "11",
               "label": "STAT 11",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "12",
               "label": "STAT 12",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "13",
               "label": "STAT 13",
-              "value": 2,
+              "value": 3,
               "projected": false
             },
             {
@@ -48662,13 +50152,13 @@
             {
               "id": "21",
               "label": "STAT 21",
-              "value": 59.26,
+              "value": 57.14,
               "projected": false
             },
             {
               "id": "22",
               "label": "STAT 22",
-              "value": 179,
+              "value": 225,
               "projected": false
             },
             {
@@ -48716,18 +50206,24 @@
             {
               "id": "65",
               "label": "STAT 65",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "68",
               "label": "STAT 68",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "73",
               "label": "STAT 73",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "156",
+              "label": "STAT 156",
               "value": 1,
               "projected": false
             },
@@ -48740,7 +50236,7 @@
             {
               "id": "211",
               "label": "STAT 211",
-              "value": 7,
+              "value": 11,
               "projected": false
             },
             {
@@ -49043,7 +50539,7 @@
         "wins": 6,
         "losses": 8
       },
-      "total": 177.3,
+      "total": 186.8,
       "projected": 87.4,
       "starters": [
         {
@@ -49051,7 +50547,7 @@
           "name": "Christian McCaffrey",
           "team": "SF",
           "position": "RB",
-          "points": 6.2,
+          "points": 9.7,
           "scoringPeriodId": 16,
           "projected": 19.6,
           "gameStats": [
@@ -49112,55 +50608,79 @@
             {
               "id": "41",
               "label": "RECEIVING TARGETS",
-              "value": 3,
+              "value": 5,
               "projected": false
             },
             {
               "id": "42",
               "label": "RECEIVING YARDS",
-              "value": 12,
+              "value": 27,
               "projected": false
             },
             {
               "id": "47",
               "label": "STAT 47",
-              "value": 2,
+              "value": 5,
               "projected": false
             },
             {
               "id": "48",
               "label": "STAT 48",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "49",
+              "label": "STAT 49",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "50",
+              "label": "STAT 50",
               "value": 1,
               "projected": false
             },
             {
               "id": "53",
               "label": "RECEPTIONS",
-              "value": 3,
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "54",
+              "label": "STAT 54",
+              "value": 1,
               "projected": false
             },
             {
               "id": "58",
               "label": "TARGETS",
-              "value": 4,
+              "value": 7,
               "projected": false
             },
             {
               "id": "59",
               "label": "STAT 59",
-              "value": 21,
+              "value": 32,
               "projected": false
             },
             {
               "id": "60",
               "label": "STAT 60",
-              "value": 4,
+              "value": 5.4,
               "projected": false
             },
             {
               "id": "61",
               "label": "STAT 61",
-              "value": 12,
+              "value": 27,
+              "projected": false
+            },
+            {
+              "id": "156",
+              "label": "STAT 156",
+              "value": 1,
               "projected": false
             },
             {
@@ -50647,10 +52167,149 @@
           "name": "Jaguars D/ST",
           "team": "JAX",
           "position": "DEF",
-          "points": 0,
+          "points": 6,
           "scoringPeriodId": 16,
           "projected": 5,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "89",
+              "label": "DEFENSE SACKS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "90",
+              "label": "DEFENSE INTERCEPTIONS",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "91",
+              "label": "DEFENSE FUMBLES RECOVERED",
+              "value": 0,
+              "projected": false
+            },
+            {
+              "id": "92",
+              "label": "DEFENSE TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "95",
+              "label": "POINTS ALLOWED",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "99",
+              "label": "STAT 99",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "100",
+              "label": "STAT 100",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "107",
+              "label": "STAT 107",
+              "value": 26,
+              "projected": false
+            },
+            {
+              "id": "108",
+              "label": "STAT 108",
+              "value": 20,
+              "projected": false
+            },
+            {
+              "id": "109",
+              "label": "STAT 109",
+              "value": 46,
+              "projected": false
+            },
+            {
+              "id": "110",
+              "label": "STAT 110",
+              "value": 15,
+              "projected": false
+            },
+            {
+              "id": "111",
+              "label": "STAT 111",
+              "value": 9,
+              "projected": false
+            },
+            {
+              "id": "112",
+              "label": "STAT 112",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "113",
+              "label": "STAT 113",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "114",
+              "label": "STAT 114",
+              "value": 96,
+              "projected": false
+            },
+            {
+              "id": "116",
+              "label": "STAT 116",
+              "value": 9,
+              "projected": false
+            },
+            {
+              "id": "117",
+              "label": "STAT 117",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "120",
+              "label": "STAT 120",
+              "value": 17,
+              "projected": false
+            },
+            {
+              "id": "127",
+              "label": "STAT 127",
+              "value": 250,
+              "projected": false
+            },
+            {
+              "id": "130",
+              "label": "STAT 130",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "187",
+              "label": "STAT 187",
+              "value": 17,
+              "projected": false
+            },
+            {
+              "id": "191",
+              "label": "STAT 191",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "89",
@@ -52133,6 +53792,12 @@
               "projected": false
             },
             {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "210",
               "label": "STAT 210",
               "value": 1,
@@ -53527,7 +55192,7 @@
         "wins": 9,
         "losses": 5
       },
-      "total": 189.6,
+      "total": 217.5,
       "projected": 116.8,
       "starters": [
         {
@@ -53893,20 +55558,20 @@
           "name": "Ashton Jeanty",
           "team": "LV",
           "position": "RB",
-          "points": 23.9,
+          "points": 25.7,
           "scoringPeriodId": 16,
           "projected": 19,
           "gameStats": [
             {
               "id": "23",
               "label": "RUSHING ATTEMPTS",
-              "value": 16,
+              "value": 19,
               "projected": false
             },
             {
               "id": "24",
               "label": "RUSHING YARDS",
-              "value": 83,
+              "value": 101,
               "projected": false
             },
             {
@@ -53918,30 +55583,36 @@
             {
               "id": "27",
               "label": "STAT 27",
-              "value": 16,
+              "value": 20,
               "projected": false
             },
             {
               "id": "28",
               "label": "STAT 28",
-              "value": 8,
+              "value": 10,
               "projected": false
             },
             {
               "id": "29",
               "label": "STAT 29",
-              "value": 4,
+              "value": 5,
               "projected": false
             },
             {
               "id": "30",
               "label": "STAT 30",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "31",
               "label": "STAT 31",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "32",
+              "label": "STAT 32",
               "value": 1,
               "projected": false
             },
@@ -53958,15 +55629,21 @@
               "projected": false
             },
             {
+              "id": "37",
+              "label": "STAT 37",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "39",
               "label": "STAT 39",
-              "value": 5.188,
+              "value": 5.316,
               "projected": false
             },
             {
               "id": "40",
               "label": "STAT 40",
-              "value": 83,
+              "value": 101,
               "projected": false
             },
             {
@@ -54090,6 +55767,12 @@
               "projected": false
             },
             {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "158",
               "label": "STAT 158",
               "value": 6,
@@ -54110,7 +55793,7 @@
             {
               "id": "212",
               "label": "STAT 212",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
@@ -54389,7 +56072,7 @@
           "name": "Brock Bowers",
           "team": "LV",
           "position": "TE",
-          "points": 15.6,
+          "points": 19,
           "scoringPeriodId": 16,
           "projected": 17.4,
           "gameStats": [
@@ -54420,25 +56103,25 @@
             {
               "id": "41",
               "label": "RECEIVING TARGETS",
-              "value": 7,
+              "value": 9,
               "projected": false
             },
             {
               "id": "42",
               "label": "RECEIVING YARDS",
-              "value": 85,
+              "value": 99,
               "projected": false
             },
             {
               "id": "47",
               "label": "STAT 47",
-              "value": 17,
+              "value": 19,
               "projected": false
             },
             {
               "id": "48",
               "label": "STAT 48",
-              "value": 8,
+              "value": 9,
               "projected": false
             },
             {
@@ -54462,7 +56145,7 @@
             {
               "id": "53",
               "label": "RECEPTIONS",
-              "value": 7,
+              "value": 9,
               "projected": false
             },
             {
@@ -54474,25 +56157,31 @@
             {
               "id": "58",
               "label": "TARGETS",
-              "value": 7,
+              "value": 9,
               "projected": false
             },
             {
               "id": "59",
               "label": "STAT 59",
-              "value": 61,
+              "value": 62,
               "projected": false
             },
             {
               "id": "60",
               "label": "STAT 60",
-              "value": 12.143,
+              "value": 11,
               "projected": false
             },
             {
               "id": "61",
               "label": "STAT 61",
-              "value": 85,
+              "value": 99,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
               "projected": false
             },
             {
@@ -54504,7 +56193,7 @@
             {
               "id": "213",
               "label": "STAT 213",
-              "value": 4,
+              "value": 5,
               "projected": false
             }
           ],
@@ -54909,10 +56598,149 @@
           "name": "Trevor Lawrence",
           "team": "JAX",
           "position": "QB",
-          "points": 0,
+          "points": 8.6,
           "scoringPeriodId": 16,
           "projected": 19.4,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "0",
+              "label": "PASSING ATTEMPTS",
+              "value": 15,
+              "projected": false
+            },
+            {
+              "id": "1",
+              "label": "PASSING COMPLETIONS",
+              "value": 9,
+              "projected": false
+            },
+            {
+              "id": "2",
+              "label": "INCOMPLETE PASSES",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "3",
+              "label": "PASSING YARDS",
+              "value": 110,
+              "projected": false
+            },
+            {
+              "id": "4",
+              "label": "PASSING TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "5",
+              "label": "STAT 5",
+              "value": 22,
+              "projected": false
+            },
+            {
+              "id": "6",
+              "label": "STAT 6",
+              "value": 11,
+              "projected": false
+            },
+            {
+              "id": "7",
+              "label": "STAT 7",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "8",
+              "label": "STAT 8",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "9",
+              "label": "STAT 9",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "10",
+              "label": "STAT 10",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "11",
+              "label": "STAT 11",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "13",
+              "label": "STAT 13",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "21",
+              "label": "STAT 21",
+              "value": 60,
+              "projected": false
+            },
+            {
+              "id": "22",
+              "label": "STAT 22",
+              "value": 110,
+              "projected": false
+            },
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "175",
+              "label": "STAT 175",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "211",
+              "label": "STAT 211",
+              "value": 5,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "0",
@@ -55194,10 +57022,107 @@
           "name": "Jakobi Meyers",
           "team": "JAX",
           "position": "WR",
-          "points": 0,
+          "points": 14.1,
           "scoringPeriodId": 16,
           "projected": 11.5,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "41",
+              "label": "RECEIVING TARGETS",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "42",
+              "label": "RECEIVING YARDS",
+              "value": 41,
+              "projected": false
+            },
+            {
+              "id": "43",
+              "label": "RECEIVING TOUCHDOWNS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "47",
+              "label": "STAT 47",
+              "value": 8,
+              "projected": false
+            },
+            {
+              "id": "48",
+              "label": "STAT 48",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "49",
+              "label": "STAT 49",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "50",
+              "label": "STAT 50",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "53",
+              "label": "RECEPTIONS",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "58",
+              "label": "TARGETS",
+              "value": 4,
+              "projected": false
+            },
+            {
+              "id": "59",
+              "label": "STAT 59",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "60",
+              "label": "STAT 60",
+              "value": 10.25,
+              "projected": false
+            },
+            {
+              "id": "61",
+              "label": "STAT 61",
+              "value": 41,
+              "projected": false
+            },
+            {
+              "id": "158",
+              "label": "STAT 158",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "183",
+              "label": "STAT 183",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "213",
+              "label": "STAT 213",
+              "value": 2,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -56530,10 +58455,47 @@
           "name": "Chris Rodriguez Jr.",
           "team": "JAX",
           "position": "RB",
-          "points": 0,
+          "points": 0.3,
           "scoringPeriodId": 16,
           "projected": 1.8,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -57396,7 +59358,32 @@
           "points": 0,
           "scoringPeriodId": 16,
           "projected": 5.3,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "114",
+              "label": "STAT 114",
+              "value": 96,
+              "projected": false
+            },
+            {
+              "id": "116",
+              "label": "STAT 116",
+              "value": 9,
+              "projected": false
+            },
+            {
+              "id": "117",
+              "label": "STAT 117",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "42",
@@ -60819,10 +62806,77 @@
           "name": "J.K. Dobbins",
           "team": "JAX",
           "position": "RB",
-          "points": 0,
+          "points": 2.8,
           "scoringPeriodId": 16,
           "projected": 7.6,
-          "gameStats": [],
+          "gameStats": [
+            {
+              "id": "23",
+              "label": "RUSHING ATTEMPTS",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "24",
+              "label": "RUSHING YARDS",
+              "value": 28,
+              "projected": false
+            },
+            {
+              "id": "27",
+              "label": "STAT 27",
+              "value": 5,
+              "projected": false
+            },
+            {
+              "id": "28",
+              "label": "STAT 28",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "29",
+              "label": "STAT 29",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "30",
+              "label": "STAT 30",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "33",
+              "label": "STAT 33",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "39",
+              "label": "STAT 39",
+              "value": 5.6,
+              "projected": false
+            },
+            {
+              "id": "40",
+              "label": "STAT 40",
+              "value": 28,
+              "projected": false
+            },
+            {
+              "id": "210",
+              "label": "STAT 210",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "212",
+              "label": "STAT 212",
+              "value": 1,
+              "projected": false
+            }
+          ],
           "projectedGameStats": [
             {
               "id": "23",
@@ -64581,6 +66635,12 @@
             {
               "id": "81",
               "label": "FIELD GOALS ATTEMPTED",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "82",
+              "label": "STAT 82",
               "value": 1,
               "projected": false
             },
@@ -64593,25 +66653,37 @@
             {
               "id": "84",
               "label": "STAT 84",
-              "value": 2,
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "85",
+              "label": "EXTRA POINTS MADE",
+              "value": 1,
               "projected": false
             },
             {
               "id": "86",
               "label": "STAT 86",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "87",
               "label": "STAT 87",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "155",
+              "label": "STAT 155",
               "value": 1,
               "projected": false
             },
             {
               "id": "158",
               "label": "STAT 158",
-              "value": 7,
+              "value": 8,
               "projected": false
             },
             {
@@ -64627,9 +66699,15 @@
               "projected": false
             },
             {
+              "id": "215",
+              "label": "STAT 215",
+              "value": 33,
+              "projected": false
+            },
+            {
               "id": "216",
               "label": "STAT 216",
-              "value": 76,
+              "value": 109,
               "projected": false
             },
             {
@@ -64663,32 +66741,62 @@
               "projected": false
             },
             {
+              "id": "223",
+              "label": "STAT 223",
+              "value": 6,
+              "projected": false
+            },
+            {
+              "id": "224",
+              "label": "STAT 224",
+              "value": 3,
+              "projected": false
+            },
+            {
+              "id": "225",
+              "label": "STAT 225",
+              "value": 1,
+              "projected": false
+            },
+            {
+              "id": "226",
+              "label": "STAT 226",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "229",
               "label": "STAT 229",
-              "value": 15,
+              "value": 21,
               "projected": false
             },
             {
               "id": "230",
               "label": "STAT 230",
-              "value": 7,
+              "value": 10,
               "projected": false
             },
             {
               "id": "231",
               "label": "STAT 231",
-              "value": 3,
+              "value": 5,
               "projected": false
             },
             {
               "id": "232",
               "label": "STAT 232",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "233",
               "label": "STAT 233",
+              "value": 2,
+              "projected": false
+            },
+            {
+              "id": "234",
+              "label": "STAT 234",
               "value": 1,
               "projected": false
             }
@@ -65316,38 +67424,38 @@
           "name": "Josh Downs",
           "team": "KC",
           "position": "WR",
-          "points": 4,
+          "points": 6.2,
           "scoringPeriodId": 16,
           "projected": 8.5,
           "gameStats": [
             {
               "id": "41",
               "label": "RECEIVING TARGETS",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "42",
               "label": "RECEIVING YARDS",
-              "value": 30,
+              "value": 42,
               "projected": false
             },
             {
               "id": "47",
               "label": "STAT 47",
-              "value": 6,
+              "value": 8,
               "projected": false
             },
             {
               "id": "48",
               "label": "STAT 48",
-              "value": 3,
+              "value": 4,
               "projected": false
             },
             {
               "id": "49",
               "label": "STAT 49",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
@@ -65359,13 +67467,13 @@
             {
               "id": "53",
               "label": "RECEPTIONS",
-              "value": 1,
+              "value": 2,
               "projected": false
             },
             {
               "id": "58",
               "label": "TARGETS",
-              "value": 1,
+              "value": 3,
               "projected": false
             },
             {
@@ -65377,13 +67485,13 @@
             {
               "id": "60",
               "label": "STAT 60",
-              "value": 30,
+              "value": 21,
               "projected": false
             },
             {
               "id": "61",
               "label": "STAT 61",
-              "value": 30,
+              "value": 42,
               "projected": false
             },
             {
@@ -65405,6 +67513,12 @@
               "projected": false
             },
             {
+              "id": "155",
+              "label": "STAT 155",
+              "value": 1,
+              "projected": false
+            },
+            {
               "id": "210",
               "label": "STAT 210",
               "value": 1,
@@ -65413,7 +67527,7 @@
             {
               "id": "213",
               "label": "STAT 213",
-              "value": 1,
+              "value": 2,
               "projected": false
             }
           ],
@@ -66876,7 +68990,7 @@
       "homeTeamId": "1",
       "awayTeamId": "2",
       "homeTotal": 255.26,
-      "awayTotal": 219.18,
+      "awayTotal": 228.02,
       "homeProjected": null,
       "awayProjected": null
     },
@@ -66884,8 +68998,8 @@
       "id": "86",
       "homeTeamId": "10",
       "awayTeamId": "3",
-      "homeTotal": 189.6,
-      "awayTotal": 249.08,
+      "homeTotal": 217.5,
+      "awayTotal": 250.48,
       "homeProjected": null,
       "awayProjected": null
     },
@@ -66893,8 +69007,8 @@
       "id": "87",
       "homeTeamId": "6",
       "awayTeamId": "7",
-      "homeTotal": 167.84,
-      "awayTotal": 152.1,
+      "homeTotal": 181.28,
+      "awayTotal": 165.2,
       "homeProjected": null,
       "awayProjected": null
     },
@@ -66903,7 +69017,7 @@
       "homeTeamId": "12",
       "awayTeamId": "8",
       "homeTotal": 233.56,
-      "awayTotal": 175.9,
+      "awayTotal": 208.6,
       "homeProjected": null,
       "awayProjected": null
     },
@@ -66912,7 +69026,7 @@
       "homeTeamId": "5",
       "awayTeamId": "9",
       "homeTotal": 201.74,
-      "awayTotal": 177.28,
+      "awayTotal": 186.78,
       "homeProjected": null,
       "awayProjected": null
     },
@@ -66921,7 +69035,7 @@
       "homeTeamId": "11",
       "awayTeamId": "4",
       "homeTotal": 166.14,
-      "awayTotal": 123.88,
+      "awayTotal": 133.28,
       "homeProjected": null,
       "awayProjected": null
     }
