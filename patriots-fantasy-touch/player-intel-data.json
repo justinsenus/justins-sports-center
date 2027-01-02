@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": 2026,
   "week": 17,
-  "checked_at": "2027-01-02T02:39:07.973Z",
+  "checked_at": "2027-01-02T09:38:36.326Z",
   "source_count": 30,
   "sources": [
     {
@@ -10,8 +10,8 @@
       "name": "NFL.com",
       "url": "https://www.nfl.com/news/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
-      "article_count": 70,
+      "checked_at": "2027-01-02T09:38:36.326Z",
+      "article_count": 71,
       "matched_count": 4
     },
     {
@@ -19,7 +19,7 @@
       "name": "ESPN",
       "url": "https://www.espn.com/nfl/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 50,
       "matched_count": 12
     },
@@ -28,7 +28,7 @@
       "name": "CBS Sports",
       "url": "https://www.cbssports.com/fantasy/football/players/news/all/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 24,
       "matched_count": 0
     },
@@ -37,7 +37,7 @@
       "name": "Yahoo Sports",
       "url": "https://sports.yahoo.com/nfl/rss.xml",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 50,
       "matched_count": 24
     },
@@ -46,7 +46,7 @@
       "name": "NBC Sports",
       "url": "https://www.nbcsports.com/fantasy/football/player-news",
       "status": "no_public_headlines",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 0,
       "matched_count": 0,
       "feed": "https://www.nbcsports.com/fantasy/football/player-news.atom"
@@ -56,25 +56,26 @@
       "name": "FOX Sports",
       "url": "https://www.foxsports.com/nfl",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 55,
-      "matched_count": 19
+      "matched_count": 20
     },
     {
       "id": "usatoday",
       "name": "USA TODAY",
       "url": "https://www.usatoday.com/sports/nfl/",
-      "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
-      "article_count": 19,
-      "matched_count": 2
+      "status": "unavailable",
+      "checked_at": "2027-01-02T09:38:36.326Z",
+      "article_count": 0,
+      "matched_count": 0,
+      "reason": "HTTP 402"
     },
     {
       "id": "ap",
       "name": "Associated Press",
       "url": "https://apnews.com/hub/nfl",
       "status": "unavailable",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 0,
       "matched_count": 0,
       "reason": "HTTP 403"
@@ -84,7 +85,7 @@
       "name": "Sports Illustrated",
       "url": "https://www.si.com/nfl",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 46,
       "matched_count": 7
     },
@@ -93,7 +94,7 @@
       "name": "The Athletic",
       "url": "https://www.nytimes.com/athletic/nfl/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 100,
       "matched_count": 34,
       "feed": "https://www.nytimes.com/athletic/rss/nfl/"
@@ -103,34 +104,34 @@
       "name": "Bleacher Report",
       "url": "https://bleacherreport.com/nfl",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
-      "article_count": 102,
-      "matched_count": 6
+      "checked_at": "2027-01-02T09:38:36.326Z",
+      "article_count": 144,
+      "matched_count": 9
     },
     {
       "id": "sportingnews",
       "name": "Sporting News",
       "url": "https://www.sportingnews.com/us/nfl",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 17,
-      "matched_count": 3
+      "matched_count": 2
     },
     {
       "id": "fantasypros",
       "name": "FantasyPros",
       "url": "https://www.fantasypros.com/nfl/player-news.php",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 24,
-      "matched_count": 13
+      "matched_count": 3
     },
     {
       "id": "rotoballer",
       "name": "RotoBaller",
       "url": "https://www.rotoballer.com/feed",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 15,
       "matched_count": 26
     },
@@ -139,7 +140,7 @@
       "name": "RotoWire",
       "url": "https://www.rotowire.com/rss/news.php?sport=NFL",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 5,
       "matched_count": 3
     },
@@ -148,7 +149,7 @@
       "name": "Footballguys",
       "url": "https://www.footballguys.com/news",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 59,
       "matched_count": 20
     },
@@ -157,7 +158,7 @@
       "name": "4for4",
       "url": "https://www.4for4.com/news",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 50,
       "matched_count": 1,
       "feed": "https://www.4for4.com/articles/rss.xml"
@@ -167,7 +168,7 @@
       "name": "Fantasy Life",
       "url": "https://www.fantasylife.com/articles/nfl",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 23,
       "matched_count": 1
     },
@@ -176,7 +177,7 @@
       "name": "Fantasy Alarm",
       "url": "https://www.fantasyalarm.com/articles/nfl",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 160,
       "matched_count": 4
     },
@@ -185,7 +186,7 @@
       "name": "FFToday",
       "url": "https://www.fftoday.com/news/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 1,
       "matched_count": 0
     },
@@ -194,7 +195,7 @@
       "name": "Draft Sharks",
       "url": "https://www.draftsharks.com/fantasy-football-news",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 25,
       "matched_count": 18
     },
@@ -203,7 +204,7 @@
       "name": "Establish The Run",
       "url": "https://establishtherun.com/feed/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 1,
       "matched_count": 0
     },
@@ -212,7 +213,7 @@
       "name": "Fantasy Points",
       "url": "https://www.fantasypoints.com/nfl/articles",
       "status": "no_public_headlines",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 0,
       "matched_count": 0
     },
@@ -221,7 +222,7 @@
       "name": "PFF",
       "url": "https://www.pff.com/news",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 25,
       "matched_count": 4,
       "feed": "https://www.pff.com/feed"
@@ -231,7 +232,7 @@
       "name": "PlayerProfiler",
       "url": "https://www.playerprofiler.com/news/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 100,
       "matched_count": 8,
       "feed": "https://www.playerprofiler.com/news/feed/"
@@ -241,7 +242,7 @@
       "name": "Fantasy Six Pack",
       "url": "https://fantasysixpack.net/feed/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 10,
       "matched_count": 1
     },
@@ -250,7 +251,7 @@
       "name": "Razzball",
       "url": "https://football.razzball.com/feed/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 30,
       "matched_count": 0
     },
@@ -259,16 +260,16 @@
       "name": "Pro Football Network",
       "url": "https://www.profootballnetwork.com/feed/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 50,
-      "matched_count": 16
+      "matched_count": 12
     },
     {
       "id": "patriots",
       "name": "Patriots.com",
       "url": "https://www.patriots.com/news/",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 521,
       "matched_count": 50
     },
@@ -277,7 +278,7 @@
       "name": "Pro Football Rumors",
       "url": "https://www.profootballrumors.com/feed",
       "status": "available",
-      "checked_at": "2027-01-02T02:39:07.973Z",
+      "checked_at": "2027-01-02T09:38:36.326Z",
       "article_count": 15,
       "matched_count": 0
     }
@@ -321,7 +322,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         }
       ]
     },
@@ -340,7 +341,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -362,7 +363,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -383,7 +384,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -396,7 +397,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -416,7 +417,7 @@
           "practice": null,
           "injury": "Back",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -435,7 +436,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "treharris:LAC",
@@ -450,7 +451,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -458,7 +459,7 @@
           "practice": null,
           "injury": "Back",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -479,7 +480,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -501,7 +502,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -522,7 +523,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -544,7 +545,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -576,7 +577,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -589,7 +590,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -610,7 +611,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -632,7 +633,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -653,7 +654,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -666,7 +667,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -687,7 +688,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -709,7 +710,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -730,7 +731,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -743,7 +744,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -764,7 +765,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -786,7 +787,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -807,7 +808,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -820,7 +821,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -841,7 +842,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -854,7 +855,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -875,7 +876,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -927,7 +928,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -935,7 +936,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -956,7 +957,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -986,7 +987,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1007,7 +1008,7 @@
           "practice": null,
           "injury": "Shoulder",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1017,21 +1018,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
-      "news": [
-        {
-          "player_key": "xavierworthy:KC",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Xavier Worthy (shoulder) ruled out for Week 17",
-          "url": "https://www.fantasypros.com/nfl/news/630429/xavier-worthy-shoulder-ruled-out-week-17.php",
-          "published_at": null
-        }
-      ],
+      "news": [],
       "reports": [
         {
           "player_key": "xavierworthy:KC",
@@ -1045,7 +1037,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "xavierworthy:KC",
@@ -1060,7 +1052,7 @@
           "reported_at": null,
           "play_probability": 0,
           "probability_type": "confirmed_out",
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -1068,7 +1060,7 @@
           "practice": null,
           "injury": "Shoulder",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1078,7 +1070,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1099,7 +1091,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1112,7 +1104,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1132,7 +1124,7 @@
           "practice": null,
           "injury": "Hamstring",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1145,7 +1137,7 @@
           "practice": null,
           "injury": "Hamstring",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1166,7 +1158,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1185,7 +1177,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -1193,7 +1185,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1214,7 +1206,7 @@
           "practice": null,
           "injury": "Achilles",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1224,7 +1216,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1276,7 +1268,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -1284,7 +1276,7 @@
           "practice": null,
           "injury": "Achilles",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1294,7 +1286,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1315,7 +1307,7 @@
           "practice": null,
           "injury": "Illness",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1325,7 +1317,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1361,7 +1353,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "stefondiggs:WAS",
@@ -1376,7 +1368,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -1384,7 +1376,7 @@
           "practice": null,
           "injury": "Illness",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1394,7 +1386,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1415,7 +1407,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1428,7 +1420,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1449,20 +1441,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
-        {
-          "player_key": "mikegesicki:CIN",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Mike Gesicki catches three passes in Week 17 win",
-          "url": "https://www.fantasypros.com/nfl/news/630400/mike-gesicki-catches-three-passes-week-17-win.php",
-          "published_at": null
-        },
         {
           "player_key": "mikegesicki:CIN",
           "source": "patriots",
@@ -1479,7 +1463,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1500,7 +1484,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1528,7 +1512,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -1536,7 +1520,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1557,7 +1541,7 @@
           "practice": null,
           "injury": "Calf",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1567,7 +1551,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1580,22 +1564,6 @@
           "title": "Devonta Smith (calf) will miss week 17",
           "url": "https://www.playerprofiler.com/news/devonta-smith-calf-will-miss-week-17/",
           "published_at": "2027-01-01T23:15:00.000Z"
-        },
-        {
-          "player_key": "devontasmith:PHI",
-          "source": "yahoo",
-          "source_name": "Yahoo Sports",
-          "title": "Eagles-49ers Final Injury Report: DeVonta Smith among 5 ruled OUT, Jalen Carter doubtful",
-          "url": "https://sports.yahoo.com/nfl/articles/eagles-49ers-final-injury-report-214956419.html",
-          "published_at": "2027-01-01T21:49:56.000Z"
-        },
-        {
-          "player_key": "devontasmith:PHI",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "DeVonta Smith (calf) ruled out for Week 17",
-          "url": "https://www.fantasypros.com/nfl/news/630428/devonta-smith-calf-ruled-out-week-17.php",
-          "published_at": null
         },
         {
           "player_key": "devontasmith:PHI",
@@ -1627,7 +1595,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -1635,7 +1603,7 @@
           "practice": null,
           "injury": "Calf",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1645,7 +1613,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1666,7 +1634,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1679,7 +1647,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1700,7 +1668,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1752,7 +1720,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -1760,7 +1728,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1792,7 +1760,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1814,7 +1782,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1835,7 +1803,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1848,7 +1816,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1869,7 +1837,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1891,7 +1859,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1912,7 +1880,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1925,7 +1893,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1946,7 +1914,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -1956,7 +1924,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -1975,7 +1943,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "woodymarks:HOU",
@@ -1990,7 +1958,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -1998,7 +1966,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -2008,7 +1976,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2029,7 +1997,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2042,7 +2010,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2063,7 +2031,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -2073,7 +2041,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2101,7 +2069,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -2109,7 +2077,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -2119,7 +2087,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2139,7 +2107,7 @@
           "practice": null,
           "injury": "Knee - ACL",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2152,7 +2120,7 @@
           "practice": null,
           "injury": "Knee - ACL",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2173,7 +2141,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2195,7 +2163,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2227,7 +2195,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2257,7 +2225,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2278,7 +2246,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2291,7 +2259,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2323,7 +2291,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2336,7 +2304,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2357,7 +2325,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2379,7 +2347,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2400,7 +2368,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2460,7 +2428,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -2468,7 +2436,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2489,7 +2457,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2511,7 +2479,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2543,7 +2511,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2556,7 +2524,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2587,7 +2555,7 @@
           "practice": null,
           "injury": "Ribs",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2606,7 +2574,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "sionevaki:DET",
@@ -2621,7 +2589,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -2629,7 +2597,7 @@
           "practice": null,
           "injury": "Ribs",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2650,12 +2618,20 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
+        {
+          "player_key": "camskattebo:NYG",
+          "source": "pfn",
+          "source_name": "Pro Football Network",
+          "title": "‘I Don’t Know What Got in (Cam) Skattebo’s Head,’ ‘Situation Is Crazy’ — Ex-Ravens LB Reacts to Giants RB’s Altercation With John Harbaugh",
+          "url": "https://www.profootballnetwork.com/ravens-bart-scott-cam-skattebo-john-harbaugh-giants-020127/",
+          "published_at": "2027-01-02T09:36:52.000Z"
+        },
         {
           "player_key": "camskattebo:NYG",
           "source": "yahoo",
@@ -2696,7 +2672,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2717,7 +2693,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2730,7 +2706,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2762,36 +2738,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
-        {
-          "player_key": "joeburrow:CIN",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘I Don’t See It,’ ‘A Jekyll-and-Hyde Contender’ — NFL Analysts Dissect Joe Burrow and Crew’s Playoff Credentials After Bengals’ Nervy OT Win vs. Ravens",
-          "url": "https://www.profootballnetwork.com/nfl-analysts-joe-burrow-playoff-credentials-bengals-ravens-win/",
-          "published_at": "2027-01-01T19:44:43.000Z"
-        },
-        {
-          "player_key": "joeburrow:CIN",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘Doesn’t Matter How They Won’ — Chiefs Super Bowl Champion Defends Joe Burrow, Bengals Amid Criticism Over AFC North Title Celebrations",
-          "url": "https://www.profootballnetwork.com/chiefs-sb-champ-joe-burrow-bengals-afc-north-title-celebrations/",
-          "published_at": "2027-01-01T18:35:56.000Z"
-        },
-        {
-          "player_key": "joeburrow:CIN",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘You Tripping,’ ‘Imagine JSN With Joe Burrow’ — NFL Fans Split Over Super Bowl Champion CB Putting Jaxon Smith-Njigba Above Ja’Marr Chase",
-          "url": "https://www.profootballnetwork.com/sb-champ-cb-jaxon-smith-njigba-over-jamarr-chase/",
-          "published_at": "2027-01-01T16:15:56.000Z"
-        },
         {
           "player_key": "joeburrow:CIN",
           "source": "espn",
@@ -2823,14 +2775,6 @@
           "title": "Joe Burrow’s ‘MVP statement’, Lions vs Bears, Should Dak consider leaving the Cowboys? | FTF",
           "url": "https://www.foxsports.com/watch/fmc-h7jprk1st28kczj8",
           "published_at": null
-        },
-        {
-          "player_key": "joeburrow:CIN",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Joe Burrow tosses four touchdowns in Week 17 win over Ravens",
-          "url": "https://www.fantasypros.com/nfl/news/630405/joe-burrow-tosses-four-touchdowns-week-17-win-over-ravens.php",
-          "published_at": null
         }
       ],
       "reports": [
@@ -2846,7 +2790,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -2854,7 +2798,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2875,7 +2819,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2888,7 +2832,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2909,7 +2853,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2931,7 +2875,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2952,7 +2896,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -2971,7 +2915,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -2979,7 +2923,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3000,7 +2944,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3062,7 +3006,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3083,7 +3027,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3096,7 +3040,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3117,7 +3061,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3130,7 +3074,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3151,7 +3095,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3164,7 +3108,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3196,7 +3140,7 @@
           "practice": null,
           "injury": "Illness",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -3206,7 +3150,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3242,7 +3186,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "audricestime:NO",
@@ -3257,7 +3201,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -3265,7 +3209,7 @@
           "practice": null,
           "injury": "Illness",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -3275,7 +3219,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3307,7 +3251,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3320,7 +3264,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3341,7 +3285,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3360,7 +3304,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -3368,7 +3312,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3389,7 +3333,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3402,7 +3346,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3423,7 +3367,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3453,7 +3397,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3474,7 +3418,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3487,7 +3431,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3508,7 +3452,7 @@
           "practice": null,
           "injury": "Concussion",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -3518,7 +3462,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3602,7 +3546,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -3610,7 +3554,7 @@
           "practice": null,
           "injury": "Concussion",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -3620,7 +3564,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3641,21 +3585,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
-      "news": [
-        {
-          "player_key": "teehiggins:CIN",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Tee Higgins surpasses 100 yards in Week 17 win over Ravens",
-          "url": "https://www.fantasypros.com/nfl/news/630403/tee-higgins-surpasses-100-yards-week-17-win-over-ravens.php",
-          "published_at": null
-        }
-      ],
+      "news": [],
       "reports": [
         {
           "source": "ESPN roster",
@@ -3663,7 +3598,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3684,7 +3619,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3697,7 +3632,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3718,7 +3653,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3754,7 +3689,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -3762,7 +3697,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3783,7 +3718,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3796,7 +3731,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3816,7 +3751,7 @@
           "practice": null,
           "injury": "Abdomen",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3835,7 +3770,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "tankdell:HOU",
@@ -3850,7 +3785,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -3858,7 +3793,7 @@
           "practice": null,
           "injury": "Abdomen",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3879,7 +3814,7 @@
           "practice": null,
           "injury": "Leg",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -3889,7 +3824,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3902,14 +3837,6 @@
           "title": "Who Should I Start for Week 17? Dalton Kincaid, Brevyn Spann-Ford, Colston Loveland, Sam LaPorta, T.J. Hockenson, Juwan Johnson, Dallas Goedert, Tommy Tremble, Gunnar Helm",
           "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-dalton-kincaid-brevyn-spann-ford-colston-loveland-sam-laporta-t-j-hockenson-juwan-johnson-dallas-goedert-tommy-tremble-gunnar-helm-2/2035802",
           "published_at": "2027-01-01T17:44:30.000Z"
-        },
-        {
-          "player_key": "daltonkincaid:BUF",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Dalton Kincaid (hip) questionable for Week 17",
-          "url": "https://www.fantasypros.com/nfl/news/630408/dalton-kincaid-hip-questionable-week-17.php",
-          "published_at": null
         },
         {
           "player_key": "daltonkincaid:BUF",
@@ -3941,7 +3868,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "daltonkincaid:BUF",
@@ -3956,7 +3883,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -3964,7 +3891,7 @@
           "practice": null,
           "injury": "Leg",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -3974,7 +3901,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -3995,7 +3922,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4025,7 +3952,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4046,7 +3973,7 @@
           "practice": null,
           "injury": "Illness",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4056,7 +3983,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4140,7 +4067,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -4148,7 +4075,7 @@
           "practice": null,
           "injury": "Illness",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4158,7 +4085,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4179,7 +4106,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4192,7 +4119,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4231,9 +4158,9 @@
           "player_key": "tombrady:FA",
           "source": "pfn",
           "source_name": "Pro Football Network",
-          "title": "‘They Cannot Find a Way To Get Past That Defense’ — Tom Brady Names 1 Team That Could Trouble Kyle Shanahan’s 49ers",
-          "url": "https://www.profootballnetwork.com/tom-brady-team-trouble-kyle-shanahan-49ers-super-bowl/",
-          "published_at": "2027-01-01T19:07:18.000Z"
+          "title": "‘You Lose, You Give Up the Top Spot,’ ‘It’s Very Humbling’ — Tom Brady Pores Through What Loss to Chiefs Means For Kyle Shanahan’s 49ers",
+          "url": "https://www.profootballnetwork.com/tom-brady-concern-kyle-shanahan-49ers-chiefs-020127/",
+          "published_at": "2027-01-02T07:39:13.000Z"
         },
         {
           "player_key": "tombrady:FA",
@@ -4241,6 +4168,14 @@
           "source_name": "FOX Sports",
           "title": "Tom Brady on Patriots’ ‘a** kicking’ from Jets & how often NFL players are aware of contract bonuses",
           "url": "https://www.foxsports.com/watch/fmc-nz6d22ue5qn13m9a",
+          "published_at": null
+        },
+        {
+          "player_key": "tombrady:FA",
+          "source": "fox",
+          "source_name": "FOX Sports",
+          "title": "Tom Brady is the guy for many situations – except maybe the cold.",
+          "url": "https://www.foxsports.com/watch-vertical/fmc-smyfo6cvicrwmh5p",
           "published_at": null
         },
         {
@@ -4293,7 +4228,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4303,17 +4238,25 @@
           "player_key": "dakprescott:DAL",
           "source": "pfn",
           "source_name": "Pro Football Network",
-          "title": "‘That’s the Best Situation’ — 5-Time Pro Bowler Argues Cowboys Star Dak Prescott Should Push for Trade to AFC Team",
-          "url": "https://www.profootballnetwork.com/pro-bowler-cowboys-dak-prescott-push-trade-afc-team/",
-          "published_at": "2027-01-01T23:42:17.000Z"
+          "title": "‘Cowboys Are Mired in Mediocrity,’ ‘Everything Needs To Change’ — Hall of Famer Reveals What Haul He’d Give Up in a Dak Prescott Trade",
+          "url": "https://www.profootballnetwork.com/hall-of-famer-dak-prescott-trade-haul-cowboys/",
+          "published_at": "2027-01-02T08:02:06.000Z"
+        },
+        {
+          "player_key": "dakprescott:DAL",
+          "source": "yahoo",
+          "source_name": "Yahoo Sports",
+          "title": "Dak Prescott wants to remain a Cowboy",
+          "url": "https://sports.yahoo.com/nfl/articles/dak-prescott-wants-remain-cowboy-032548927.html",
+          "published_at": "2027-01-02T03:25:48.000Z"
         },
         {
           "player_key": "dakprescott:DAL",
           "source": "pfn",
           "source_name": "Pro Football Network",
-          "title": "‘Not Supposed To Be in Front of Bryce Young,’ ‘Those Yards Are Empty Calories’ — Dak Prescott Gets No Sympathy From Shannon Sharpe on Pro Bowl Snub",
-          "url": "https://www.profootballnetwork.com/dak-prescott-no-sympathy-shannon-sharpe-pro-bowl-snub/",
-          "published_at": "2027-01-01T21:12:53.000Z"
+          "title": "‘That’s the Best Situation’ — 5-Time Pro Bowler Argues Cowboys Star Dak Prescott Should Push for Trade to AFC Team",
+          "url": "https://www.profootballnetwork.com/pro-bowler-cowboys-dak-prescott-push-trade-afc-team/",
+          "published_at": "2027-01-01T23:42:17.000Z"
         }
       ],
       "reports": [
@@ -4323,7 +4266,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4344,7 +4287,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4354,7 +4297,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4373,7 +4316,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -4381,7 +4324,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4391,7 +4334,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4405,7 +4348,16 @@
         "sleeper": "536"
       },
       "provider_reports": [],
-      "news": [],
+      "news": [
+        {
+          "player_key": "antoniobrown:FA",
+          "source": "pfn",
+          "source_name": "Pro Football Network",
+          "title": "‘I’m Disappointed,’ ‘The Guy Was Ridiculous’ — NFL Legend Rondé Barber Makes Feelings Clear on Antonio Brown’s Snub from 2027 Hall of Fame Finalists",
+          "url": "https://www.profootballnetwork.com/im-disappointed-the-guy-was-ridiculous-nfl-legend-ronde-barber-makes-feelings-clear-on-antonio-browns-snub-from-2027-hall-of-fame-finalists/",
+          "published_at": "2027-01-02T08:36:08.000Z"
+        }
+      ],
       "reports": []
     },
     "timtebow:FA": {
@@ -4434,7 +4386,7 @@
           "practice": null,
           "injury": "Quadriceps",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4444,21 +4396,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
-      "news": [
-        {
-          "player_key": "joshjacobs:GB",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘Might Wind Up Keeping Him Out’ — Sports Doctor Weighs In on Josh Jacobs’ Injury Ahead of Packers’ Week 17 Clash vs. Texans",
-          "url": "https://www.profootballnetwork.com/sports-doctor-josh-jacobs-injury-packers-texans-week-17/",
-          "published_at": "2027-01-01T20:07:18.000Z"
-        }
-      ],
+      "news": [],
       "reports": [
         {
           "player_key": "joshjacobs:GB",
@@ -4472,7 +4415,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "joshjacobs:GB",
@@ -4487,7 +4430,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -4495,7 +4438,7 @@
           "practice": null,
           "injury": "Quadriceps",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4505,7 +4448,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4526,7 +4469,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4539,7 +4482,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4560,7 +4503,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4573,7 +4516,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4594,7 +4537,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4607,7 +4550,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4628,7 +4571,7 @@
           "practice": null,
           "injury": "Knee - MCL",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4638,7 +4581,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4651,7 +4594,7 @@
           "practice": null,
           "injury": "Knee - MCL",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -4661,7 +4604,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4682,7 +4625,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4695,7 +4638,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4727,7 +4670,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4740,7 +4683,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4761,7 +4704,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4774,7 +4717,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4795,7 +4738,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4808,7 +4751,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4829,7 +4772,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4851,7 +4794,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4872,7 +4815,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4902,7 +4845,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4923,7 +4866,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4942,7 +4885,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -4950,7 +4893,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -4971,12 +4914,20 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
+        {
+          "player_key": "georgepickens:DAL",
+          "source": "pfn",
+          "source_name": "Pro Football Network",
+          "title": "‘How Many Strikes Do You Get?’ — Patriots Legend Rob Gronkowski Warns Cowboys’ George Pickens To Be ‘Squeaky Clean’ Or Risk Losing Millions",
+          "url": "https://www.profootballnetwork.com/rob-gronkowski-george-pickens-cowboys-contract-nfl/",
+          "published_at": "2027-01-02T04:56:10.000Z"
+        },
         {
           "player_key": "georgepickens:DAL",
           "source": "pfn",
@@ -5011,22 +4962,6 @@
         },
         {
           "player_key": "georgepickens:DAL",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘We’ve Seen the Man Quit’ — Shannon Sharpe Brings Up George Pickens’ Steelers Tenure To Call Out WR’s Disciplinary Issues With Cowboys",
-          "url": "https://www.profootballnetwork.com/shannon-sharpe-george-pickens-steelers-tenure-disciplinary-issues-cowboys/",
-          "published_at": "2027-01-01T16:59:16.000Z"
-        },
-        {
-          "player_key": "georgepickens:DAL",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘Let Him Go,’ ‘He’s an Easy Target’ — Legendary NFL WR Comes to George Pickens’ Defense Amid Concerns Over Cowboys Star’s Conduct",
-          "url": "https://www.profootballnetwork.com/chad-johnson-defends-george-pickens-cowboys/",
-          "published_at": "2027-01-01T16:55:18.000Z"
-        },
-        {
-          "player_key": "georgepickens:DAL",
           "source": "nfl",
           "source_name": "NFL.com",
           "title": "NEWS Pickens' future in Dallas: Jones weighs next step for Cowboys WR ahead of FA How will Jerry Jones and the Cowboys handle free agency after another disappointing season? George Pickens is a name to watch. Dec 30, 2026",
@@ -5041,7 +4976,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5062,7 +4997,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5075,7 +5010,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5096,7 +5031,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5118,7 +5053,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5139,7 +5074,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5193,7 +5128,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5221,7 +5156,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         }
       ]
     },
@@ -5240,7 +5175,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5253,14 +5188,6 @@
           "title": "Chase Brown (ankle) unlikely to play Week 16",
           "url": "https://www.playerprofiler.com/news/chase-brown-ankle-unlikely-to-play-week-16/",
           "published_at": "2026-12-24T17:26:46.000Z"
-        },
-        {
-          "player_key": "chasebrown:CIN",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Chase Brown bottled up in Week 17 win",
-          "url": "https://www.fantasypros.com/nfl/news/630402/chase-brown-bottled-up-week-17-win.php",
-          "published_at": null
         }
       ],
       "reports": [
@@ -5276,7 +5203,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -5284,7 +5211,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5333,7 +5260,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5346,7 +5273,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5367,7 +5294,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5380,7 +5307,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5401,7 +5328,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5414,7 +5341,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5435,7 +5362,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5448,7 +5375,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5480,12 +5407,20 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
+        {
+          "player_key": "kaelonblack:SF",
+          "source": "rotowire",
+          "source_name": "RotoWire",
+          "title": "Kaelon Black: San Francisco's RB1 for Week 17",
+          "url": "https://www.rotowire.com//football/player/kaelon-black-19607",
+          "published_at": "2027-01-02T02:42:00.000Z"
+        },
         {
           "player_key": "kaelonblack:SF",
           "source": "rotoballer",
@@ -5502,7 +5437,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5523,7 +5458,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5536,7 +5471,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5557,7 +5492,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5603,7 +5538,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5624,7 +5559,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5646,7 +5581,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5666,7 +5601,7 @@
           "practice": null,
           "injury": "Hamstring",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5679,7 +5614,7 @@
           "practice": null,
           "injury": "Hamstring",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5700,7 +5635,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5713,7 +5648,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5734,7 +5669,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5747,7 +5682,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5768,7 +5703,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -5778,7 +5713,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5826,6 +5761,14 @@
         },
         {
           "player_key": "jahmyrgibbs:DET",
+          "source": "bleacher",
+          "source_name": "Bleacher Report",
+          "title": "Bleacher Report • 4d Lions Take Down Giants on MNF 🦁 Jahmyr Gibbs joins rare NFL club in 2-TD game 📲",
+          "url": "https://bleacherreport.com/articles/25550077-lions-beat-giants-amid-mccarthy-gibbs-injuries-box-score-stats-highlights-goff-top-players",
+          "published_at": null
+        },
+        {
+          "player_key": "jahmyrgibbs:DET",
           "source": "footballguys",
           "source_name": "Footballguys",
           "title": "Jahmyr Gibbs player page",
@@ -5862,7 +5805,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "jahmyrgibbs:DET",
@@ -5877,7 +5820,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -5885,7 +5828,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -5895,7 +5838,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5916,7 +5859,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5929,7 +5872,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5949,7 +5892,7 @@
           "practice": null,
           "injury": "Abdomen",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -5977,7 +5920,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -5985,7 +5928,7 @@
           "practice": null,
           "injury": "Abdomen",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6006,7 +5949,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6019,7 +5962,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6040,7 +5983,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6062,7 +6005,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6103,7 +6046,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6116,7 +6059,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6137,7 +6080,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6150,7 +6093,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6171,7 +6114,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6184,7 +6127,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6216,7 +6159,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6238,7 +6181,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6259,7 +6202,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6272,14 +6215,6 @@
           "title": "Who Should I Start for Week 17? Kaelon Black, Braelon Allen, Cam Skattebo, Emeka Egbuka, Jaylen Warren, Denzel Boston, Travis Etienne Jr., Ryan Flournoy, Harrison Wallace III",
           "url": "https://www.rotoballer.com/who-should-i-start-for-week-17-kaelon-black-braelon-allen-cam-skattebo-emeka-egbuka-jaylen-warren-denzel-boston-travis-etienne-jr-ryan-flournoy-harrison-wallace-iii-2/2035831",
           "published_at": "2027-01-01T17:48:53.000Z"
-        },
-        {
-          "player_key": "denzelboston:CLE",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Denzel Boston (hamstring) off injury report for Week 17",
-          "url": "https://www.fantasypros.com/nfl/news/630412/denzel-boston-hamstring-off-injury-report-week-17.php",
-          "published_at": null
         },
         {
           "player_key": "denzelboston:CLE",
@@ -6303,7 +6238,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -6311,7 +6246,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6332,7 +6267,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6345,7 +6280,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6366,7 +6301,7 @@
           "practice": null,
           "injury": "Neck",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -6376,7 +6311,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6398,7 +6333,7 @@
           "practice": null,
           "injury": "Neck",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -6408,7 +6343,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6428,12 +6363,28 @@
           "practice": null,
           "injury": "Thumb",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
+        {
+          "player_key": "lamarjackson:BAL",
+          "source": "pfn",
+          "source_name": "Pro Football Network",
+          "title": "‘His Body Is Breaking Down,’ ‘Maybe He Needs a Change’ — NFL Legend Delivers Brutally Honest Read on Lamar Jackson’s Situation in Baltimore",
+          "url": "https://www.profootballnetwork.com/nfl-legend-delivers-blunt-assessment-lamar-jackson-ravens-future/",
+          "published_at": "2027-01-02T07:13:49.000Z"
+        },
+        {
+          "player_key": "lamarjackson:BAL",
+          "source": "pfn",
+          "source_name": "Pro Football Network",
+          "title": "‘Such a Troll,’ ‘Delusion Is Actually Astronomical’ — NFL Fans Shut Down Ravens QB Lamar Jackson-Falcons Speculation in Light of IG Story",
+          "url": "https://www.profootballnetwork.com/lamar-jackson-falcons-rumors-instagram-story-010127/",
+          "published_at": "2027-01-02T05:46:20.000Z"
+        },
         {
           "player_key": "lamarjackson:BAL",
           "source": "athletic",
@@ -6466,7 +6417,7 @@
           "practice": null,
           "injury": "Thumb",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6515,7 +6466,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6537,7 +6488,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6558,7 +6509,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6580,7 +6531,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6601,7 +6552,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6629,7 +6580,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -6637,7 +6588,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6658,7 +6609,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6688,7 +6639,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6709,7 +6660,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6731,7 +6682,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6752,7 +6703,7 @@
           "practice": null,
           "injury": "Hamstring",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -6762,7 +6713,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6806,7 +6757,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -6814,7 +6765,7 @@
           "practice": null,
           "injury": "Hamstring",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -6824,7 +6775,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6844,7 +6795,7 @@
           "practice": null,
           "injury": "Suspension",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6857,7 +6808,7 @@
           "practice": null,
           "injury": "Suspension",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6878,7 +6829,7 @@
           "practice": null,
           "injury": "Abdomen",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -6888,7 +6839,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -6976,14 +6927,6 @@
         },
         {
           "player_key": "christianmccaffrey:SF",
-          "source": "usatoday",
-          "source_name": "USA TODAY",
-          "title": "Will Christian McCaffrey play in Week 17? 49ers RB on injury report USA TODAY",
-          "url": "https://www.usatoday.com/story/sports/nfl/49ers/2027/01/01/is-christian-mccaffrey-playing-update/93449220007/",
-          "published_at": null
-        },
-        {
-          "player_key": "christianmccaffrey:SF",
           "source": "fantasypros",
           "source_name": "FantasyPros",
           "title": "Christian McCaffrey (kidney) out for Week 17",
@@ -7020,7 +6963,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -7028,7 +6971,7 @@
           "practice": null,
           "injury": "Abdomen",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -7038,7 +6981,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7066,7 +7009,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         }
       ]
     },
@@ -7085,12 +7028,20 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
+        {
+          "player_key": "patrickmahomes:KC",
+          "source": "yahoo",
+          "source_name": "Yahoo Sports",
+          "title": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years",
+          "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-set-surpass-peyton-091126854.html",
+          "published_at": "2027-01-02T09:11:26.000Z"
+        },
         {
           "player_key": "patrickmahomes:KC",
           "source": "fox",
@@ -7121,7 +7072,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -7129,7 +7080,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7151,14 +7102,6 @@
           "title": "Samaje Perine’s big day, Anthony Richardson’s second-half meltdown power Bengals past Colts",
           "url": "https://www.nytimes.com/athletic/7889684/2026/12/26/bengals-colts-takeaways-result-score/",
           "published_at": "2026-12-27T00:45:42.000Z"
-        },
-        {
-          "player_key": "samajeperine:CIN",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Samaje Perine held in check in Week 17 win",
-          "url": "https://www.fantasypros.com/nfl/news/630401/samaje-perine-held-check-week-17-win.php",
-          "published_at": null
         }
       ],
       "reports": [
@@ -7174,7 +7117,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         }
       ]
     },
@@ -7193,7 +7136,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7206,7 +7149,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7227,7 +7170,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7240,7 +7183,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7261,7 +7204,7 @@
           "practice": null,
           "injury": "Shoulder",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -7271,7 +7214,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7284,14 +7227,6 @@
           "title": "49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel",
           "url": "https://www.espn.com/nfl/story/_/id/50941309/49ers-meet-eagles-mccaffrey-evans-samuel",
           "published_at": "2027-01-02T01:20:42Z"
-        },
-        {
-          "player_key": "deebosamuel:SF",
-          "source": "rotowire",
-          "source_name": "RotoWire",
-          "title": "Deebo Samuel: Officially out this week",
-          "url": "https://www.rotowire.com//football/player/deebo-samuel-13429",
-          "published_at": "2027-01-01T21:59:00.000Z"
         },
         {
           "player_key": "deebosamuel:SF",
@@ -7331,7 +7266,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -7339,7 +7274,7 @@
           "practice": null,
           "injury": "Shoulder",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -7349,7 +7284,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7370,7 +7305,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7383,7 +7318,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7403,7 +7338,7 @@
           "practice": null,
           "injury": "Knee - MCL",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7416,7 +7351,7 @@
           "practice": null,
           "injury": "Knee - MCL",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7437,7 +7372,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7456,7 +7391,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -7464,7 +7399,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7485,7 +7420,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7498,7 +7433,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7519,7 +7454,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7532,7 +7467,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7553,7 +7488,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7581,7 +7516,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -7589,7 +7524,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7610,7 +7545,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -7620,7 +7555,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7684,6 +7619,22 @@
         },
         {
           "player_key": "kylemonangai:CHI",
+          "source": "bleacher",
+          "source_name": "Bleacher Report",
+          "title": "Bleacher Report • 3d Ben Johnson Calls Out Zaire Bears HC ‘was not happy’ after Packers LB injured Kyle Monangai",
+          "url": "https://bleacherreport.com/articles/25550310-bears-ben-johnson-calls-out-zaire-franklin-tackle-kyle-monangai-after-injury-i-was-not-happy",
+          "published_at": null
+        },
+        {
+          "player_key": "kylemonangai:CHI",
+          "source": "bleacher",
+          "source_name": "Bleacher Report",
+          "title": "Bleacher Report • 4d Zaire Suspension Not Expected Matt LaFleur says punishment for Packers LB ‘would be shocking’ after injuring Kyle Monangai",
+          "url": "https://bleacherreport.com/articles/25549954-packers-hc-says-zaire-franklin-suspension-would-be-shocking-after-lb-injured-bears-kyle-monangai",
+          "published_at": null
+        },
+        {
+          "player_key": "kylemonangai:CHI",
           "source": "footballguys",
           "source_name": "Footballguys",
           "title": "Kyle Monangai player page",
@@ -7712,7 +7663,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "kylemonangai:CHI",
@@ -7727,7 +7678,7 @@
           "reported_at": null,
           "play_probability": 0,
           "probability_type": "confirmed_out",
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -7735,7 +7686,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -7745,7 +7696,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7766,7 +7717,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7779,7 +7730,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7800,7 +7751,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7846,7 +7797,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7867,7 +7818,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7905,7 +7856,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7933,7 +7884,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         }
       ]
     },
@@ -7962,7 +7913,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7975,7 +7926,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -7996,7 +7947,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8009,7 +7960,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8030,29 +7981,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
-      "news": [
-        {
-          "player_key": "jamarrchase:CIN",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘You Tripping,’ ‘Imagine JSN With Joe Burrow’ — NFL Fans Split Over Super Bowl Champion CB Putting Jaxon Smith-Njigba Above Ja’Marr Chase",
-          "url": "https://www.profootballnetwork.com/sb-champ-cb-jaxon-smith-njigba-over-jamarr-chase/",
-          "published_at": "2027-01-01T16:15:56.000Z"
-        },
-        {
-          "player_key": "jamarrchase:CIN",
-          "source": "fantasypros",
-          "source_name": "FantasyPros",
-          "title": "Ja'Marr Chase hauls in three touchdowns in Week 17 win over Ravens",
-          "url": "https://www.fantasypros.com/nfl/news/630404/jamarr-chase-hauls-three-touchdowns-week-17-win-over-ravens.php",
-          "published_at": null
-        }
-      ],
+      "news": [],
       "reports": [
         {
           "source": "ESPN roster",
@@ -8060,7 +7994,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8081,7 +8015,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8094,7 +8028,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8115,7 +8049,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8125,7 +8059,7 @@
           "player_key": "chubahubbard:CAR",
           "source": "bleacher",
           "source_name": "Bleacher Report",
-          "title": "Bleacher Report • 1d Notable Pro Bowl Snubs 🤨 Chuba Hubbard doesn’t make roster despite top-3 rushing season 📲",
+          "title": "Bleacher Report • 2d Notable Pro Bowl Snubs 🤨 Chuba Hubbard doesn’t make roster despite top-3 rushing season 📲",
           "url": "https://bleacherreport.com/articles/25550786-nfl-pro-bowl-snubs-and-top-reaction-jordan-love-chuba-hubbard-2026-27s-biggest-omissions",
           "published_at": null
         }
@@ -8143,7 +8077,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -8151,7 +8085,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8172,7 +8106,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8200,7 +8134,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -8208,7 +8142,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8229,7 +8163,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8242,7 +8176,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8263,7 +8197,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8276,7 +8210,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8297,7 +8231,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8316,7 +8250,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -8324,7 +8258,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8345,7 +8279,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8358,7 +8292,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8379,7 +8313,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -8389,7 +8323,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8545,7 +8479,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "drakemaye:NE",
@@ -8560,7 +8494,7 @@
           "reported_at": null,
           "play_probability": 0,
           "probability_type": "confirmed_out",
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -8568,7 +8502,7 @@
           "practice": null,
           "injury": "Ankle",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -8578,7 +8512,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8599,7 +8533,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8612,7 +8546,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8633,7 +8567,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8646,7 +8580,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8667,7 +8601,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8680,7 +8614,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8701,7 +8635,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8714,7 +8648,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8757,7 +8691,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8770,7 +8704,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8791,7 +8725,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8804,7 +8738,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8825,7 +8759,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -8835,7 +8769,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -8967,7 +8901,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "rhamondrestevenson:NE",
@@ -8982,7 +8916,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "Sleeper roster",
@@ -8990,7 +8924,7 @@
           "practice": null,
           "injury": "Knee",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         },
@@ -9000,7 +8934,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9021,7 +8955,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9034,7 +8968,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9055,20 +8989,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
-        {
-          "player_key": "bryceyoung:CAR",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘Not Supposed To Be in Front of Bryce Young,’ ‘Those Yards Are Empty Calories’ — Dak Prescott Gets No Sympathy From Shannon Sharpe on Pro Bowl Snub",
-          "url": "https://www.profootballnetwork.com/dak-prescott-no-sympathy-shannon-sharpe-pro-bowl-snub/",
-          "published_at": "2027-01-01T21:12:53.000Z"
-        },
         {
           "player_key": "bryceyoung:CAR",
           "source": "fox",
@@ -9091,7 +9017,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -9099,7 +9025,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9120,20 +9046,12 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
       ],
       "news": [
-        {
-          "player_key": "jaxonsmithnjigba:SEA",
-          "source": "pfn",
-          "source_name": "Pro Football Network",
-          "title": "‘You Tripping,’ ‘Imagine JSN With Joe Burrow’ — NFL Fans Split Over Super Bowl Champion CB Putting Jaxon Smith-Njigba Above Ja’Marr Chase",
-          "url": "https://www.profootballnetwork.com/sb-champ-cb-jaxon-smith-njigba-over-jamarr-chase/",
-          "published_at": "2027-01-01T16:15:56.000Z"
-        },
         {
           "player_key": "jaxonsmithnjigba:SEA",
           "source": "pff",
@@ -9180,7 +9098,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -9188,7 +9106,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9208,7 +9126,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9218,9 +9136,9 @@
           "player_key": "shedeursanders:CLE",
           "source": "pfn",
           "source_name": "Pro Football Network",
-          "title": "‘They Want to Get Him Up Out of There,’ ‘Y’all Thrive on Misery’ — Steelers Legend Slams Browns Media’s Treatment of Shedeur Sanders",
-          "url": "https://www.profootballnetwork.com/steelers-legend-browns-media-shedeur-sanders-treatment/",
-          "published_at": "2027-01-01T20:54:13.000Z"
+          "title": "‘If Shedeur (Sanders) Has Another Bad Game, It May Be One Bad Game Too Many’ — 2-Time Patriots Champ Warns Browns QB Time Is Running Out",
+          "url": "https://www.profootballnetwork.com/patriots-champ-warns-shedeur-sanders-browns-qb/",
+          "published_at": "2027-01-02T06:40:13.000Z"
         },
         {
           "player_key": "shedeursanders:CLE",
@@ -9238,7 +9156,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9258,7 +9176,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9288,7 +9206,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9308,7 +9226,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9330,7 +9248,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9350,7 +9268,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9363,7 +9281,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9383,7 +9301,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9396,7 +9314,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9416,7 +9334,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9442,7 +9360,7 @@
           "player_key": "jalenhurts:PHI",
           "source": "bleacher",
           "source_name": "Bleacher Report",
-          "title": "Bleacher Report • 9h Jalen Hurts ‘Looking Stronger’ Eagles QB spending more time around practice facility (Philadelphia Inquirer)",
+          "title": "Bleacher Report • 16h Jalen Hurts ‘Looking Stronger’ Eagles QB spending more time around practice facility (Philadelphia Inquirer)",
           "url": "https://bleacherreport.com/articles/25551796-jalen-hurts-reportedly-spending-more-time-eagles-facility-new-update-blood-clot-recovery",
           "published_at": null
         }
@@ -9454,7 +9372,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9474,7 +9392,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9487,7 +9405,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9507,7 +9425,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9529,7 +9447,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9549,7 +9467,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9562,7 +9480,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9582,7 +9500,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9626,7 +9544,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "genosmith:NYJ",
@@ -9641,7 +9559,7 @@
           "reported_at": null,
           "play_probability": null,
           "probability_type": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -9649,7 +9567,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9669,7 +9587,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9721,7 +9639,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "player_key": "buckyirving:TB",
@@ -9736,7 +9654,7 @@
           "reported_at": null,
           "play_probability": 0,
           "probability_type": "confirmed_out",
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -9744,7 +9662,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9764,7 +9682,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9777,7 +9695,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9797,7 +9715,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9816,7 +9734,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -9824,7 +9742,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9844,7 +9762,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9857,7 +9775,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9877,7 +9795,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9915,7 +9833,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9935,7 +9853,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9948,7 +9866,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9968,7 +9886,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -9981,7 +9899,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10001,7 +9919,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10014,7 +9932,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10034,7 +9952,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10047,7 +9965,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10067,7 +9985,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10096,14 +10014,6 @@
           "title": "Giants place J.J. McCarthy on injured reserve in telling move",
           "url": "https://sports.yahoo.com/nfl/articles/giants-place-j-j-mccarthy-220442489.html",
           "published_at": "2027-01-01T22:04:42.000Z"
-        },
-        {
-          "player_key": "jjmccarthy:NYG",
-          "source": "yahoo",
-          "source_name": "Yahoo Sports",
-          "title": "Carson Wentz will be Giants’ third quarterback; J.J. McCarthy placed on IR",
-          "url": "https://sports.yahoo.com/nfl/articles/carson-wentz-giants-third-quarterback-213504732.html",
-          "published_at": "2027-01-01T21:51:56.000Z"
         },
         {
           "player_key": "jjmccarthy:NYG",
@@ -10160,22 +10070,6 @@
           "title": "The Giants claim Carson Wentz off waivers and place J.J. McCarthy on IR",
           "url": "https://www.foxsports.com/articles/nfl/the-giants-claim-carson-wentz-off-waivers-and-place-jj-mccarthy-on-ir",
           "published_at": null
-        },
-        {
-          "player_key": "jjmccarthy:NYG",
-          "source": "usatoday",
-          "source_name": "USA TODAY",
-          "title": "Giants add veteran QB to roster after JJ McCarthy injury USA TODAY",
-          "url": "https://www.usatoday.com/story/sports/nfl/giants/2027/01/01/giants-carson-wentz-waiver-claim/93450055007/",
-          "published_at": null
-        },
-        {
-          "player_key": "jjmccarthy:NYG",
-          "source": "sportingnews",
-          "source_name": "Sporting News",
-          "title": "Giants claim ex-Eagles QB off waivers from Vikings after J.J. McCarthy injury The Giants have found their veteran QB addition, and it's not Aaron Rodgers. Matt Sullivan",
-          "url": "https://www.sportingnews.com/us/nfl/new-york-giants/news/giants-claim-ex-vikings-eagles-qb-waivers-after-jj-mccarthy/9693c3396a7cb5036a95851b",
-          "published_at": null
         }
       ],
       "reports": [
@@ -10191,7 +10085,7 @@
           "play_probability": 0,
           "probability_type": "confirmed_out",
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -10199,7 +10093,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10219,7 +10113,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10232,7 +10126,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10252,7 +10146,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10265,7 +10159,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10285,7 +10179,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10307,7 +10201,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10327,7 +10221,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10346,7 +10240,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -10354,7 +10248,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10374,7 +10268,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10387,7 +10281,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10407,7 +10301,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10426,7 +10320,7 @@
           "play_probability": null,
           "probability_type": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z"
+          "checked_at": "2027-01-02T09:38:36.326Z"
         },
         {
           "source": "ESPN roster",
@@ -10434,7 +10328,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10454,7 +10348,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10476,7 +10370,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10496,7 +10390,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10518,7 +10412,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10538,7 +10432,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10551,7 +10445,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10571,7 +10465,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10584,7 +10478,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10604,7 +10498,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
@@ -10617,7 +10511,7 @@
           "practice": null,
           "injury": null,
           "reported_at": null,
-          "checked_at": "2027-01-02T02:39:07.973Z",
+          "checked_at": "2027-01-02T09:38:36.326Z",
           "week": null,
           "play_probability": null
         }
